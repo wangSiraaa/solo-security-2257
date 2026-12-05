@@ -1,0 +1,298 @@
+{
+  "chords": {
+    "selectable": []
+  },
+  "contract_range": [
+    60,
+    65
+  ],
+  "hashes": {
+    "segments/60/v120.wav": "ffdbc1acc09f7572c7ff6d9f5d52228e37ae3d2e0064061270195a268bd272b3",
+    "segments/60/v24.wav": "b440d176bd753c81a854490452df39d2d2af73ca41bbcfb89fd8c2429bc59ccb",
+    "segments/60/v48.wav": "29ae0283eaa846c29ac554d836c70af579f0c9524f3633f12509fd77ddaa68b9",
+    "segments/60/v72.wav": "ff09c517c139b35f294ef7b3108a460be810670a74abe776b2f17d097ce92962",
+    "segments/60/v96.wav": "805b7f0479c6fda86b8f16a6ec92ec1049e1f096a9329efd7ce5710b4a824fde",
+    "segments/61/v120.wav": "f375b0a9effcef8330892882d66fde828973e0378d9675ffc23c84b9ae13dabd",
+    "segments/61/v24.wav": "3e8f82803afe4a8951851d65cb14678d18acfbdeddd38d1c9151b5654561ab5e",
+    "segments/61/v48.wav": "395d2413fa472a62e9cb12a0884244582aac0ed1a2bebe90275cd1dbaa98e94c",
+    "segments/61/v72.wav": "f86b2e424f9de8372204b05df2651c40eb851a8fa14353d3cd0f6e8a65949400",
+    "segments/61/v96.wav": "ad861c75d0a570bbb120ee9c2833de78f61bc76650e6d9bb5d270d9519edccbc",
+    "segments/62/v120.wav": "59082a8ad58e3c25a3b03c6bb50065bfb5c27f9297ea66e5b4d58aded619f4a2",
+    "segments/62/v24.wav": "9cfaa0d10b2ab9018dd2822d7aa0363b09a0cb84181bb75376510f091a88bfc5",
+    "segments/62/v48.wav": "99adb76325498279dd76a1b6dd754b90042f99d8bf1276c10321bcc661c92e82",
+    "segments/62/v72.wav": "e232d79085fa14e300f5127b2855952b6cd9ac07c0f529d7bbbe748e34792f76",
+    "segments/62/v96.wav": "52d26ddf0fdb7eac5894b08351396aab8dff9416ff7e9347e3478e8a4306501c",
+    "segments/63/v120.wav": "a6511f0a881ed6105ea03a41edc6688ed2e31d97497b1802a971d18510b9c5d7",
+    "segments/63/v24.wav": "4c918a91d1763c4067a040bc6d1f06d4b04c94ad51346716d0f672131f170fcf",
+    "segments/63/v48.wav": "abb3f1448fbe22c05338028fb5d965216108f796bce878201b8abe1c83d60f18",
+    "segments/63/v72.wav": "8cd5d8b134ae057fea53164a3d3c807227b8ed6b6f074b3cfcaef4b129cdf3c3",
+    "segments/63/v96.wav": "273ba379634a483113353c22f662ea2355d9e0b3cfefc37d46a76da5fb89b12d",
+    "segments/64/v120.wav": "5a1c7218cb66c757c95c0365f2202f0bb5d79ff8f4084e25371427890e60ecb6",
+    "segments/64/v24.wav": "2f32250d8ad82a2c85cec690e0c99b1d218639bbfe4a0d03bc060ed72f302c3e",
+    "segments/64/v48.wav": "4ee3cd9f3e39ba7f76cf957e671f69f4dee93e696be5d5b29f4dec274f13655b",
+    "segments/64/v72.wav": "d235852c62e9e32b7e00a772dd6998b4ff667e664403d1cd67d3f46a2927a1eb",
+    "segments/64/v96.wav": "37f7b964d95a3bf645dafc2244c39345e40a71862eae8f5f9d0d2c5f055b490a",
+    "segments/65/v120.wav": "e05e279df5aca7a4c3261109e19b9b3ea5a8152d40a8bfe465e3213984d7a183",
+    "segments/65/v24.wav": "49354ec237dc5bcaf66d42af9090e75b2de79b69bc636bf7b95a83b25bddd9e8",
+    "segments/65/v48.wav": "b1956172ad3bc3dd78112eff550576bf346b3fb735956b345608d0ca85220dcd",
+    "segments/65/v72.wav": "511217b08f1aa7b84fc3fe38f8406d4743bd206af114438665e1a3604e846b5a",
+    "segments/65/v96.wav": "8d89c19a45b217af79313ee733ed786f2fcf0d79246bbed859e9486775715f9d"
+  },
+  "license": {
+    "contract_range": [
+      60,
+      65
+    ],
+    "max_cents_shift": 50.0,
+    "name": "ensemble_scoped_60_65",
+    "notes": {
+      "60": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "61": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "62": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "63": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "64": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "65": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "original_samples": [],
+    "tails": []
+  },
+  "max_cents_shift": 50.0,
+  "route": "B_contract_continuous",
+  "segments": {
+    "60": {
+      "baked_cents": -0.4064655759681695,
+      "name": "C4",
+      "reference_pitch_hz": 261.6255653005986,
+      "steps": [
+        {
+          "file": "segments/60/v24.wav",
+          "velocity": 24
+        },
+        {
+          "file": "segments/60/v48.wav",
+          "velocity": 48
+        },
+        {
+          "file": "segments/60/v72.wav",
+          "velocity": 72
+        },
+        {
+          "file": "segments/60/v96.wav",
+          "velocity": 96
+        },
+        {
+          "file": "segments/60/v120.wav",
+          "velocity": 120
+        }
+      ],
+      "velocity_grid": [
+        24,
+        48,
+        72,
+        96,
+        120
+      ]
+    },
+    "61": {
+      "baked_cents": -1.2122536805121442,
+      "name": "C#4",
+      "reference_pitch_hz": 277.1826309768721,
+      "steps": [
+        {
+          "file": "segments/61/v24.wav",
+          "velocity": 24
+        },
+        {
+          "file": "segments/61/v48.wav",
+          "velocity": 48
+        },
+        {
+          "file": "segments/61/v72.wav",
+          "velocity": 72
+        },
+        {
+          "file": "segments/61/v96.wav",
+          "velocity": 96
+        },
+        {
+          "file": "segments/61/v120.wav",
+          "velocity": 120
+        }
+      ],
+      "velocity_grid": [
+        24,
+        48,
+        72,
+        96,
+        120
+      ]
+    },
+    "62": {
+      "baked_cents": 0.6591318863072291,
+      "name": "D4",
+      "reference_pitch_hz": 293.6647679174076,
+      "steps": [
+        {
+          "file": "segments/62/v24.wav",
+          "velocity": 24
+        },
+        {
+          "file": "segments/62/v48.wav",
+          "velocity": 48
+        },
+        {
+          "file": "segments/62/v72.wav",
+          "velocity": 72
+        },
+        {
+          "file": "segments/62/v96.wav",
+          "velocity": 96
+        },
+        {
+          "file": "segments/62/v120.wav",
+          "velocity": 120
+        }
+      ],
+      "velocity_grid": [
+        24,
+        48,
+        72,
+        96,
+        120
+      ]
+    },
+    "63": {
+      "baked_cents": 1.3080253655942449,
+      "name": "D#4",
+      "reference_pitch_hz": 311.1269837220809,
+      "steps": [
+        {
+          "file": "segments/63/v24.wav",
+          "velocity": 24
+        },
+        {
+          "file": "segments/63/v48.wav",
+          "velocity": 48
+        },
+        {
+          "file": "segments/63/v72.wav",
+          "velocity": 72
+        },
+        {
+          "file": "segments/63/v96.wav",
+          "velocity": 96
+        },
+        {
+          "file": "segments/63/v120.wav",
+          "velocity": 120
+        }
+      ],
+      "velocity_grid": [
+        24,
+        48,
+        72,
+        96,
+        120
+      ]
+    },
+    "64": {
+      "baked_cents": -0.38316289066488524,
+      "name": "E4",
+      "reference_pitch_hz": 329.6275569128699,
+      "steps": [
+        {
+          "file": "segments/64/v24.wav",
+          "velocity": 24
+        },
+        {
+          "file": "segments/64/v48.wav",
+          "velocity": 48
+        },
+        {
+          "file": "segments/64/v72.wav",
+          "velocity": 72
+        },
+        {
+          "file": "segments/64/v96.wav",
+          "velocity": 96
+        },
+        {
+          "file": "segments/64/v120.wav",
+          "velocity": 120
+        }
+      ],
+      "velocity_grid": [
+        24,
+        48,
+        72,
+        96,
+        120
+      ]
+    },
+    "65": {
+      "baked_cents": -0.2243921379297158,
+      "name": "F4",
+      "reference_pitch_hz": 349.2282314330039,
+      "steps": [
+        {
+          "file": "segments/65/v24.wav",
+          "velocity": 24
+        },
+        {
+          "file": "segments/65/v48.wav",
+          "velocity": 48
+        },
+        {
+          "file": "segments/65/v72.wav",
+          "velocity": 72
+        },
+        {
+          "file": "segments/65/v96.wav",
+          "velocity": 96
+        },
+        {
+          "file": "segments/65/v120.wav",
+          "velocity": 120
+        }
+      ],
+      "velocity_grid": [
+        24,
+        48,
+        72,
+        96,
+        120
+      ]
+    }
+  },
+  "sr": 32000
+}

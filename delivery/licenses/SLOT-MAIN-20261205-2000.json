@@ -1,0 +1,14 @@
+{
+  "doc_type": "slot_lock",
+  "kind": "ensemble_performance",
+  "lock_scope": [
+    "venue_gate",
+    "device_time",
+    "score_kit"
+  ],
+  "lock_token_sha256": "3a7e8eb218ed20f8736028d0d2c3579d8589fc7af5cf5b15e5cf4a4629623186",
+  "locked_at": "2026-12-05T18:05:32+00:00",
+  "scheduled_local": "2026-12-05T20:00:00+08:00/2026-12-05T20:30:00+08:00",
+  "slot_id": "SLOT-MAIN-20261205-2000",
+  "status": "locked"
+}

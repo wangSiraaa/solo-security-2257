@@ -1,0 +1,62 @@
+{
+  "assemblable": false,
+  "blocker_count": 2,
+  "blockers": [
+    "材料缺件: ARR-venue_piano-76（BING_PIANO beat 4.0 midi 76）",
+    "时差不可修正: loan_scope-vs-venue_piano Δ=+0.280s"
+  ],
+  "decision_if_blocked": "refuse_at_entrance_or_next_slot; 禁止交付无权播放的音",
+  "drift_evidence": {
+    "loan_scope-vs-venue_piano": {
+      "abs_exceeds_tol": true,
+      "measured_drift_s": 0.28,
+      "tol_s": 0.05
+    }
+  },
+  "material_blockers": [
+    {
+      "beat": 4.0,
+      "event_index": 3,
+      "item_id": "ARR-venue_piano-76",
+      "midi": 76,
+      "note": "名录/谱面需要该音，但授权到件中没有可播放字节",
+      "reason": "到件缺失 ARR-venue_piano-76: 场地声源登记无此键: venue_piano midi=76",
+      "source": "venue_piano",
+      "voice_id": "BING_PIANO"
+    }
+  ],
+  "rights": {
+    "allowed_transition_beats": [],
+    "ensemble_use_as_written": true,
+    "key_policy": "original_only",
+    "time_align_allowed": false,
+    "transpose_allowed": false
+  },
+  "score_id": "BING-ORIG-ONLY-01",
+  "sync_blockers": [
+    {
+      "allowed_transition_beats": [],
+      "measured_drift_s": 0.28,
+      "reason": "两源实测时差 +0.280s（近半拍）超过 ±50ms 容差；该谱只准原调且无获准过渡点/对齐许可，无法合规凑齐连续齐声部",
+      "source_pair": "loan_scope-vs-venue_piano",
+      "time_align_allowed": false,
+      "tolerance_s": 0.05
+    }
+  ],
+  "used_sources": {
+    "loan_scope": [
+      "BING_GLOCK#0:midi60",
+      "BING_GLOCK#1:midi64",
+      "BING_GLOCK#2:midi65",
+      "BING_GLOCK#3:midi64",
+      "BING_GLOCK#4:midi65"
+    ],
+    "venue_piano": [
+      "BING_PIANO#0:midi72",
+      "BING_PIANO#1:midi67",
+      "BING_PIANO#2:midi64",
+      "BING_PIANO#3:midi76",
+      "BING_PIANO#4:midi72"
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "beats_per_bar": 4,
+  "bpm": 100.0,
+  "duration_beats": 16.0,
+  "id": "ORD-CLASS-01",
+  "kind": "ordinary_class",
+  "license_id": "LIC-CLASS-ORDINARY-01",
+  "material_basis": "loan_ordinary",
+  "title_zh": "普通课·三声和弦练习（声部齐·已批准）",
+  "voices": [
+    {
+      "events": [
+        {
+          "beat": 0.0,
+          "dur_beats": 1.0,
+          "midi": 60,
+          "velocity": 96
+        },
+        {
+          "beat": 4.0,
+          "dur_beats": 4.0,
+          "midi": 60,
+          "velocity": 96
+        },
+        {
+          "beat": 8.0,
+          "dur_beats": 4.0,
+          "midi": 62,
+          "velocity": 96
+        },
+        {
+          "beat": 12.0,
+          "dur_beats": 4.0,
+          "midi": 65,
+          "velocity": 96
+        }
+      ],
+      "gain": 0.5,
+      "id": "V_BASS",
+      "kind": "loan_glock",
+      "layer": 2,
+      "name_zh": "低音声部（和弦根音）",
+      "source": "loan_ordinary"
+    },
+    {
+      "drill_target": true,
+      "events": [
+        {
+          "beat": 1.0,
+          "dur_beats": 1.0,
+          "midi": 64,
+          "velocity": 96
+        },
+        {
+          "beat": 4.0,
+          "dur_beats": 4.0,
+          "midi": 64,
+          "velocity": 96
+        },
+        {
+          "beat": 8.0,
+          "dur_beats": 4.0,
+          "midi": 65,
+          "velocity": 96
+        },
+        {
+          "beat": 12.0,
+          "dur_beats": 4.0,
+          "midi": 69,
+          "velocity": 96
+        }
+      ],
+      "gain": 0.5,
+      "id": "V_MID",
+      "kind": "loan_glock",
+      "layer": 2,
+      "name_zh": "中声声部（和弦三音；故障抽件声）",
+      "source": "loan_ordinary"
+    },
+    {
+      "events": [
+        {
+          "beat": 2.0,
+          "dur_beats": 1.0,
+          "midi": 67,
+          "velocity": 96
+        },
+        {
+          "beat": 4.0,
+          "dur_beats": 4.0,
+          "midi": 67,
+          "velocity": 96
+        },
+        {
+          "beat": 8.0,
+          "dur_beats": 4.0,
+          "midi": 69,
+          "velocity": 96
+        },
+        {
+          "beat": 12.0,
+          "dur_beats": 4.0,
+          "midi": 72,
+          "velocity": 96
+        }
+      ],
+      "gain": 0.5,
+      "id": "V_HIGH",
+      "kind": "loan_glock",
+      "layer": 2,
+      "name_zh": "高声部（和弦五音）",
+      "source": "loan_ordinary"
+    }
+  ]
+}

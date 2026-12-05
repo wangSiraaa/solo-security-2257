@@ -1,0 +1,25 @@
+// 公开可重排采样库（授权范围外的键不存在）
+<region> sample=samples/60/0.wav lokey=60 hikey=60 lovel=1 hivel=42
+<region> sample=samples/60/1.wav lokey=60 hikey=60 lovel=34 hivel=74
+<region> sample=samples/60/2.wav lokey=60 hikey=60 lovel=66 hivel=106
+<region> sample=samples/60/3.wav lokey=60 hikey=60 lovel=98 hivel=127
+<region> sample=samples/61/0.wav lokey=61 hikey=61 lovel=1 hivel=42
+<region> sample=samples/61/1.wav lokey=61 hikey=61 lovel=34 hivel=74
+<region> sample=samples/61/2.wav lokey=61 hikey=61 lovel=66 hivel=106
+<region> sample=samples/61/3.wav lokey=61 hikey=61 lovel=98 hivel=127
+<region> sample=samples/62/0.wav lokey=62 hikey=62 lovel=1 hivel=42
+<region> sample=samples/62/1.wav lokey=62 hikey=62 lovel=34 hivel=74
+<region> sample=samples/62/2.wav lokey=62 hikey=62 lovel=66 hivel=106
+<region> sample=samples/62/3.wav lokey=62 hikey=62 lovel=98 hivel=127
+<region> sample=samples/63/0.wav lokey=63 hikey=63 lovel=1 hivel=42
+<region> sample=samples/63/1.wav lokey=63 hikey=63 lovel=34 hivel=74
+<region> sample=samples/63/2.wav lokey=63 hikey=63 lovel=66 hivel=106
+<region> sample=samples/63/3.wav lokey=63 hikey=63 lovel=98 hivel=127
+<region> sample=samples/64/0.wav lokey=64 hikey=64 lovel=1 hivel=42
+<region> sample=samples/64/1.wav lokey=64 hikey=64 lovel=34 hivel=74
+<region> sample=samples/64/2.wav lokey=64 hikey=64 lovel=66 hivel=106
+<region> sample=samples/64/3.wav lokey=64 hikey=64 lovel=98 hivel=127
+<region> sample=samples/65/0.wav lokey=65 hikey=65 lovel=1 hivel=42
+<region> sample=samples/65/1.wav lokey=65 hikey=65 lovel=34 hivel=74
+<region> sample=samples/65/2.wav lokey=65 hikey=65 lovel=66 hivel=106
+<region> sample=samples/65/3.wav lokey=65 hikey=65 lovel=98 hivel=127

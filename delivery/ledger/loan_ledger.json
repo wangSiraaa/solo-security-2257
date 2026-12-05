@@ -1,0 +1,53 @@
+{
+  "loans": [
+    {
+      "arrived": true,
+      "checked_out_at": "2026-12-05T18:05:34+00:00",
+      "holder": "合奏台（甲短谱/校时）",
+      "label": "60..65 限域借包（路线A+B）",
+      "loan_item_id": "LOAN-SCOPE-PKG",
+      "manifest_hash_count": 42,
+      "package_dir": "loans/scoped_route_a",
+      "return_hash_mismatches": [],
+      "return_verified": true,
+      "returned_at": "2026-12-05T18:05:35+00:00",
+      "returned_files_checked": 42,
+      "used_by_scores": [
+        "JIA-SHORT-01(T)",
+        "CALIB-PROBES"
+      ]
+    },
+    {
+      "arrived": true,
+      "checked_out_at": "2026-12-05T18:05:34+00:00",
+      "holder": "练习班（普通课）",
+      "label": "完整普通音域借包（照旧交付，路线A+B）",
+      "loan_item_id": "LOAN-ORD-PKG",
+      "manifest_hash_count": 56,
+      "package_dir": "loans/ordinary_route_a",
+      "return_hash_mismatches": [],
+      "return_verified": true,
+      "returned_at": "2026-12-05T18:05:35+00:00",
+      "returned_files_checked": 56,
+      "used_by_scores": [
+        "ORD-CLASS-01",
+        "DRILL"
+      ]
+    },
+    {
+      "arrived": false,
+      "checked_out_at": "2026-12-05T18:05:34+00:00",
+      "holder": "合奏台",
+      "label": "三键请求中的 G4(67)：60..65 授权域外未到件",
+      "loan_item_id": "LOAN-REQUEST-67",
+      "manifest_hash_count": 0,
+      "note": "授权音域 60..65 不含 67；工厂虽放行但本次许可不覆盖，无字节到件，故无借件可退；甲路径 O 的 67 由场地备琴补。",
+      "package_dir": null,
+      "return_hash_mismatches": [],
+      "return_verified": true,
+      "returned_at": "2026-12-05T18:05:34+00:00",
+      "returned_files_checked": 0,
+      "used_by_scores": []
+    }
+  ]
+}

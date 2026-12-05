@@ -1,0 +1,23 @@
+{
+  "allowed_transition_beats": [],
+  "conditions": [
+    "只准原调",
+    "无任何获准过渡点",
+    "禁止移调与网格重对齐"
+  ],
+  "doc_type": "composer_permission",
+  "ensemble_use_allowed": true,
+  "granted_uses": [
+    "practice_render_as_written",
+    "ensemble_as_written"
+  ],
+  "key_policy": "original_only",
+  "license_id": "LIC-COMPOSER-BING-ORIG-01",
+  "party": "丙的短谱作曲方（著作权人）",
+  "received_at": "2026-12-05T18:05:32+00:00",
+  "score_id": "BING-ORIG-ONLY-01",
+  "signature_sha256": "6ed98a9aabe064566aab7fb0996db8a1ca64a74f26169aaf20f7058d3686cb37",
+  "signed_by": "作曲方（离线哈希封签）",
+  "time_align_allowed": false,
+  "transpose_allowed": false
+}

@@ -1,0 +1,134 @@
+{
+  "beat8_evidence": {
+    "aligned_O": {
+      "audible": true,
+      "grid_offset_s": 0.008,
+      "measured_onset_s": 4.808,
+      "midi": 67,
+      "onset_vs_placement_s": 0.008,
+      "placement_s": 4.8,
+      "within_aligned_limit_20ms": true
+    },
+    "transposed_T": {
+      "audible": true,
+      "delivered_midi": 65,
+      "grid_offset_s": 0.008,
+      "measured_onset_s": 4.808,
+      "note": "F4",
+      "onset_vs_placement_s": 0.008,
+      "placement_s": 4.8
+    },
+    "unaligned_diag": {
+      "audible": true,
+      "grid_offset_s": 0.28,
+      "measured_onset_s": 5.08,
+      "midi": 67,
+      "onset_vs_placement_s": 0.008,
+      "placement_s": 5.072
+    }
+  },
+  "beat8_grid_s": 4.8,
+  "choice_rationale": "主交付选路径 T：整段 B 按作曲方签准移低 2 半音后全部由限域借包实到字节构成，不依赖跨源时钟修正，版权与授权链最短、可哈希复核；路径 O（维持原调+获准备琴补 67）同样合规且已按实测时差在 beat8 对齐渲染，作为原调排练备选。",
+  "chosen_primary_path": "T_approved_transposition_at_beat8",
+  "transition_plan_beat8": {
+    "beat": 8.0,
+    "correction_to_apply_s": -0.272,
+    "grid_time_s": 4.8,
+    "license_permits_transition": true,
+    "measured_offset_vs_grid_s": 0.28,
+    "measured_onset_s": 5.08,
+    "note": "过渡拍经许可且首声片实到，可在此衔接",
+    "slice_actually_arrived": true,
+    "sync_tolerance_s": 0.05,
+    "transition_valid": true
+  },
+  "variants": {
+    "O_original_prepared_aligned": {
+      "all_cues_audible": true,
+      "beat8_cue": {
+        "audible": true,
+        "beat": 8.0,
+        "cue_id": "GLOCK_INSTR_B#0",
+        "floor_median_mag": 0.00032,
+        "item_id": "ARR-prepared_glock-67",
+        "material_present": true,
+        "measured_onset_s": 4.808,
+        "midi": 67,
+        "missing_reason": null,
+        "note_name": "G4",
+        "onset_error_s": 0.008,
+        "onset_within_tol": true,
+        "placement_s": 4.8,
+        "snr_floor_db": 41.7,
+        "source": "prepared_glock",
+        "target_hz": 392.0,
+        "target_mag": 0.03908,
+        "voice_id": "GLOCK_INSTR_B",
+        "voice_name_zh": "人声退场后的器乐段（缺原调 G4）"
+      },
+      "duration_s": 11.4,
+      "missing_cues": 0,
+      "n_audible": 17,
+      "n_cues": 17,
+      "wav": "/workspace/delivery/renders/jia_practice_original_prepared.wav"
+    },
+    "O_unaligned_diagnostic": {
+      "all_cues_audible": true,
+      "beat8_cue": {
+        "audible": true,
+        "beat": 8.0,
+        "cue_id": "GLOCK_INSTR_B#0",
+        "floor_median_mag": 0.00036,
+        "item_id": "ARR-prepared_glock-67",
+        "material_present": true,
+        "measured_onset_s": 5.08,
+        "midi": 67,
+        "missing_reason": null,
+        "note_name": "G4",
+        "onset_error_s": 0.008,
+        "onset_within_tol": true,
+        "placement_s": 5.072,
+        "snr_floor_db": 40.7,
+        "source": "prepared_glock",
+        "target_hz": 392.0,
+        "target_mag": 0.03904,
+        "voice_id": "GLOCK_INSTR_B",
+        "voice_name_zh": "人声退场后的器乐段（缺原调 G4）"
+      },
+      "duration_s": 11.4,
+      "missing_cues": 0,
+      "n_audible": 17,
+      "n_cues": 17,
+      "wav": "/workspace/delivery/renders/jia_diag_original_prepared_unaligned.wav"
+    },
+    "T_transposed": {
+      "all_cues_audible": true,
+      "beat8_cue": {
+        "audible": true,
+        "beat": 8.0,
+        "cue_id": "GLOCK_INSTR_B#0",
+        "floor_median_mag": 0.00033,
+        "item_id": "ARR-loan_scope-65-L2",
+        "material_present": true,
+        "measured_onset_s": 4.808,
+        "midi": 65,
+        "missing_reason": null,
+        "note_name": "F4",
+        "onset_error_s": 0.008,
+        "onset_within_tol": true,
+        "placement_s": 4.8,
+        "snr_floor_db": 38.8,
+        "source": "loan_scope",
+        "target_hz": 349.23,
+        "target_mag": 0.02891,
+        "voice_id": "GLOCK_INSTR_B",
+        "voice_name_zh": "人声退场后的器乐段（缺原调 G4）"
+      },
+      "duration_s": 11.4,
+      "missing_cues": 0,
+      "n_audible": 17,
+      "n_cues": 17,
+      "wav": "/workspace/delivery/renders/jia_practice_transposed.wav"
+    }
+  }
+}

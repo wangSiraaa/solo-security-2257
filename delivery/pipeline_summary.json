@@ -1,0 +1,1908 @@
+{
+  "admission_stop": {
+    "actor": "合奏台值班",
+    "kind": "admission_stopped",
+    "monotonic_s": 25136.676,
+    "payload": {
+      "must_not_report_started": true,
+      "reason": "故障演练确认名录-到件校验有效并已恢复声音；按规程停止当晚场地准入，正式演出不开演（后续甲/乙/丙均为离线练习/校时材料处理）",
+      "show_started": false
+    },
+    "phase": "admission",
+    "ts": "2026-12-05T18:05:34+00:00"
+  },
+  "audit_overview": {
+    "calibration_consumers": [
+      {
+        "actor": "合奏台校时员/甲过渡",
+        "measured_seconds": 0.1262,
+        "slot": "SLOT-CALIB-20261205-1900",
+        "work": "探针渲染+起振/互相关测时差+过渡拍判定"
+      },
+      {
+        "actor": "乙",
+        "measured_seconds": 0.0912,
+        "slot": "SLOT-CALIB-20261205-1900",
+        "work": "双琴演练渲染与可听审计（同场唯一校时）"
+      }
+    ],
+    "delivered_audio_files": [
+      {
+        "active_regions": [
+          {
+            "duration_s": 1.968,
+            "end_s": 1.968,
+            "peak_rms": 0.0918,
+            "start_s": 0.0
+          },
+          {
+            "duration_s": 1.312,
+            "end_s": 3.712,
+            "peak_rms": 0.1551,
+            "start_s": 2.4
+          },
+          {
+            "duration_s": 1.104,
+            "end_s": 5.904,
+            "peak_rms": 0.1461,
+            "start_s": 4.8
+          },
+          {
+            "duration_s": 1.04,
+            "end_s": 8.24,
+            "peak_rms": 0.1636,
+            "start_s": 7.2
+          }
+        ],
+        "all_audible": true,
+        "cues_audible": "12/12",
+        "duration_s": 11.4,
+        "key": "ordinary_class",
+        "wav": "renders/ordinary_class.wav"
+      },
+      {
+        "active_regions": [
+          {
+            "duration_s": 0.896,
+            "end_s": 0.896,
+            "peak_rms": 0.089,
+            "start_s": 0.0
+          },
+          {
+            "duration_s": 0.632,
+            "end_s": 1.832,
+            "peak_rms": 0.0864,
+            "start_s": 1.2
+          },
+          {
+            "duration_s": 1.104,
+            "end_s": 3.504,
+            "peak_rms": 0.1272,
+            "start_s": 2.4
+          },
+          {
+            "duration_s": 1.104,
+            "end_s": 5.904,
+            "peak_rms": 0.1461,
+            "start_s": 4.8
+          },
+          {
+            "duration_s": 1.04,
+            "end_s": 8.24,
+            "peak_rms": 0.1636,
+            "start_s": 7.2
+          }
+        ],
+        "all_audible": false,
+        "cues_audible": "10/12",
+        "duration_s": 11.4,
+        "key": "drill_missing_voice",
+        "wav": "renders/drill/drill_missing_voice.wav"
+      },
+      {
+        "active_regions": [
+          {
+            "duration_s": 1.968,
+            "end_s": 1.968,
+            "peak_rms": 0.0918,
+            "start_s": 0.0
+          },
+          {
+            "duration_s": 1.312,
+            "end_s": 3.712,
+            "peak_rms": 0.1551,
+            "start_s": 2.4
+          },
+          {
+            "duration_s": 1.104,
+            "end_s": 5.904,
+            "peak_rms": 0.1461,
+            "start_s": 4.8
+          },
+          {
+            "duration_s": 1.04,
+            "end_s": 8.24,
+            "peak_rms": 0.1636,
+            "start_s": 7.2
+          }
+        ],
+        "all_audible": true,
+        "cues_audible": "12/12",
+        "duration_s": 11.4,
+        "key": "ordinary_restored",
+        "wav": "renders/drill/ordinary_restored.wav"
+      },
+      {
+        "active_regions": [
+          {
+            "duration_s": 5.136,
+            "end_s": 5.136,
+            "peak_rms": 0.1638,
+            "start_s": 0.0
+          }
+        ],
+        "all_audible": true,
+        "cues_audible": "10/10",
+        "duration_s": 6.6,
+        "key": "yi_dual_piano",
+        "wav": "renders/yi_dual_piano_rehearsal.wav"
+      },
+      {
+        "active_regions": [
+          {
+            "duration_s": 3.448,
+            "end_s": 3.448,
+            "peak_rms": 0.1637,
+            "start_s": 0.0
+          },
+          {
+            "duration_s": 1.632,
+            "end_s": 5.232,
+            "peak_rms": 0.1622,
+            "start_s": 3.6
+          },
+          {
+            "duration_s": 3.28,
+            "end_s": 9.28,
+            "peak_rms": 0.1012,
+            "start_s": 6.0
+          }
+        ],
+        "all_audible": true,
+        "cues_audible": "17/17",
+        "duration_s": 11.4,
+        "key": "jia_transposed_primary",
+        "wav": "renders/jia_practice_transposed.wav"
+      },
+      {
+        "active_regions": [
+          {
+            "duration_s": 3.448,
+            "end_s": 3.448,
+            "peak_rms": 0.1637,
+            "start_s": 0.0
+          },
+          {
+            "duration_s": 2.08,
+            "end_s": 5.68,
+            "peak_rms": 0.1622,
+            "start_s": 3.6
+          },
+          {
+            "duration_s": 3.272,
+            "end_s": 9.272,
+            "peak_rms": 0.0963,
+            "start_s": 6.0
+          }
+        ],
+        "all_audible": true,
+        "cues_audible": "17/17",
+        "duration_s": 11.4,
+        "key": "jia_original_prepared_aligned",
+        "wav": "renders/jia_practice_original_prepared.wav"
+      },
+      {
+        "active_regions": [
+          {
+            "duration_s": 3.448,
+            "end_s": 3.448,
+            "peak_rms": 0.1637,
+            "start_s": 0.0
+          },
+          {
+            "duration_s": 2.256,
+            "end_s": 5.856,
+            "peak_rms": 0.1622,
+            "start_s": 3.6
+          },
+          {
+            "duration_s": 3.272,
+            "end_s": 9.272,
+            "peak_rms": 0.0963,
+            "start_s": 6.0
+          }
+        ],
+        "all_audible": true,
+        "cues_audible": "17/17",
+        "duration_s": 11.4,
+        "key": "jia_unaligned_diagnostic",
+        "wav": "renders/jia_diag_original_prepared_unaligned.wav"
+      }
+    ],
+    "drift_measured_s": 0.272,
+    "loan_returns": [
+      {
+        "files_checked": 42,
+        "item": "LOAN-SCOPE-PKG",
+        "verified": true
+      },
+      {
+        "files_checked": 56,
+        "item": "LOAN-ORD-PKG",
+        "verified": true
+      }
+    ]
+  },
+  "bing": {
+    "assessment": {
+      "assemblable": false,
+      "blocker_count": 2,
+      "blockers": [
+        "材料缺件: ARR-venue_piano-76（BING_PIANO beat 4.0 midi 76）",
+        "时差不可修正: loan_scope-vs-venue_piano Δ=+0.280s"
+      ],
+      "decision_if_blocked": "refuse_at_entrance_or_next_slot; 禁止交付无权播放的音",
+      "drift_evidence": {
+        "loan_scope-vs-venue_piano": {
+          "abs_exceeds_tol": true,
+          "measured_drift_s": 0.28,
+          "tol_s": 0.05
+        }
+      },
+      "material_blockers": [
+        {
+          "beat": 4.0,
+          "event_index": 3,
+          "item_id": "ARR-venue_piano-76",
+          "midi": 76,
+          "note": "名录/谱面需要该音，但授权到件中没有可播放字节",
+          "reason": "到件缺失 ARR-venue_piano-76: 场地声源登记无此键: venue_piano midi=76",
+          "source": "venue_piano",
+          "voice_id": "BING_PIANO"
+        }
+      ],
+      "rights": {
+        "allowed_transition_beats": [],
+        "ensemble_use_as_written": true,
+        "key_policy": "original_only",
+        "time_align_allowed": false,
+        "transpose_allowed": false
+      },
+      "score_id": "BING-ORIG-ONLY-01",
+      "sync_blockers": [
+        {
+          "allowed_transition_beats": [],
+          "measured_drift_s": 0.28,
+          "reason": "两源实测时差 +0.280s（近半拍）超过 ±50ms 容差；该谱只准原调且无获准过渡点/对齐许可，无法合规凑齐连续齐声部",
+          "source_pair": "loan_scope-vs-venue_piano",
+          "time_align_allowed": false,
+          "tolerance_s": 0.05
+        }
+      ],
+      "used_sources": {
+        "loan_scope": [
+          "BING_GLOCK#0:midi60",
+          "BING_GLOCK#1:midi64",
+          "BING_GLOCK#2:midi65",
+          "BING_GLOCK#3:midi64",
+          "BING_GLOCK#4:midi65"
+        ],
+        "venue_piano": [
+          "BING_PIANO#0:midi72",
+          "BING_PIANO#1:midi67",
+          "BING_PIANO#2:midi64",
+          "BING_PIANO#3:midi76",
+          "BING_PIANO#4:midi72"
+        ]
+      }
+    },
+    "audio_files": [],
+    "next_booking": {
+      "booking_id": "NEXT-BING-ORIG-ONLY-01",
+      "preferred_local": "2026-12-06T10:00:00+08:00/10:30+08:00",
+      "reason": "原调限定且无获准过渡点的短谱当前凑不出合规齐声部（缺 E5=76 等未到件 + 近半拍源差无许可修正点）",
+      "requested_at": "2026-12-05T18:05:35+00:00",
+      "requirements_for_next": [
+        "补齐 76(E5) 等未到原调音的授权声片或更换获准谱面",
+        "在唯一校时场重新测定声源时差并留痕",
+        "若仍需跨源衔接，须取得明确获准过渡拍与对齐许可"
+      ],
+      "score_id": "BING-ORIG-ONLY-01",
+      "status": "booked_pending_confirmation"
+    },
+    "no_audio_delivered": true,
+    "refusal": {
+      "at": "2026-12-05T18:05:35+00:00",
+      "decision": "refuse_at_entrance",
+      "entrance": "合奏台演出入口（SLOT-MAIN-20261205-2000 门禁）",
+      "evidence": {
+        "admission_state": "admission_stopped",
+        "audio_rendered": false,
+        "material_blockers": [
+          {
+            "beat": 4.0,
+            "event_index": 3,
+            "item_id": "ARR-venue_piano-76",
+            "midi": 76,
+            "note": "名录/谱面需要该音，但授权到件中没有可播放字节",
+            "reason": "到件缺失 ARR-venue_piano-76: 场地声源登记无此键: venue_piano midi=76",
+            "source": "venue_piano",
+            "voice_id": "BING_PIANO"
+          }
+        ],
+        "measured_drift_gy_s": 0.28,
+        "sync_blockers": [
+          {
+            "allowed_transition_beats": [],
+            "measured_drift_s": 0.28,
+            "reason": "两源实测时差 +0.280s（近半拍）超过 ±50ms 容差；该谱只准原调且无获准过渡点/对齐许可，无法合规凑齐连续齐声部",
+            "source_pair": "loan_scope-vs-venue_piano",
+            "time_align_allowed": false,
+            "tolerance_s": 0.05
+          }
+        ]
+      },
+      "no_playable_audio_delivered": true,
+      "reasons": [
+        "材料缺件: ARR-venue_piano-76（BING_PIANO beat 4.0 midi 76）",
+        "时差不可修正: loan_scope-vs-venue_piano Δ=+0.280s"
+      ],
+      "refusal_id": "REFUSE-BING-ORIG-ONLY-01",
+      "score_id": "BING-ORIG-ONLY-01"
+    }
+  },
+  "calibration": {
+    "beat_s": 0.6,
+    "bpm": 100.0,
+    "fixture_declared_drift_beats": 0.46,
+    "is_the_only_calibration_session": true,
+    "pair_G_vs_prepared_B": {
+      "onset": {
+        "drift_beats": 0.4533,
+        "drift_s": 0.272,
+        "matched_pairs": [
+          {
+            "delta_s": 0.272,
+            "index": 0,
+            "other_onset_s": 0.28,
+            "ref_onset_s": 0.008
+          },
+          {
+            "delta_s": 0.272,
+            "index": 1,
+            "other_onset_s": 0.88,
+            "ref_onset_s": 0.608
+          },
+          {
+            "delta_s": 0.272,
+            "index": 2,
+            "other_onset_s": 1.48,
+            "ref_onset_s": 1.208
+          },
+          {
+            "delta_s": 0.272,
+            "index": 3,
+            "other_onset_s": 2.08,
+            "ref_onset_s": 1.808
+          }
+        ],
+        "method": "onset_pair_median",
+        "other_onsets_s": [
+          0.28,
+          0.88,
+          1.48,
+          2.08
+        ],
+        "ref_onsets_s": [
+          0.008,
+          0.608,
+          1.208,
+          1.808
+        ],
+        "sr_other": 32000,
+        "sr_ref": 32000
+      },
+      "xcorr": {
+        "correlation": 0.2,
+        "drift_beats": 0.4533,
+        "drift_s": 0.272,
+        "lag_frames": 34,
+        "method": "envelope_xcorr"
+      }
+    },
+    "pair_G_vs_venue_Y": {
+      "onset": {
+        "drift_beats": 0.4667,
+        "drift_s": 0.28,
+        "matched_pairs": [
+          {
+            "delta_s": 0.272,
+            "index": 0,
+            "other_onset_s": 0.28,
+            "ref_onset_s": 0.008
+          },
+          {
+            "delta_s": 0.28,
+            "index": 1,
+            "other_onset_s": 0.888,
+            "ref_onset_s": 0.608
+          },
+          {
+            "delta_s": 0.272,
+            "index": 2,
+            "other_onset_s": 1.48,
+            "ref_onset_s": 1.208
+          },
+          {
+            "delta_s": 0.288,
+            "index": 3,
+            "other_onset_s": 2.096,
+            "ref_onset_s": 1.808
+          }
+        ],
+        "method": "onset_pair_median",
+        "other_onsets_s": [
+          0.28,
+          0.888,
+          1.48,
+          2.096
+        ],
+        "ref_onsets_s": [
+          0.008,
+          0.608,
+          1.208,
+          1.808
+        ],
+        "sr_other": 32000,
+        "sr_ref": 32000
+      },
+      "xcorr": {
+        "correlation": 0.2,
+        "drift_beats": 0.4667,
+        "drift_s": 0.28,
+        "lag_frames": 35,
+        "method": "envelope_xcorr"
+      }
+    },
+    "policy_decisions": {
+      "continuous_voice_tolerance_s": 0.05,
+      "insufficient_evidence_handling": "若某已开始段落缺实到声片/哈希/起振证据，立即把该段标 evidence_unverified 并隔离，不声称入口或齐奏、不报告开演；已混出的音频只作诊断，不进交付清单；再次排练只使用哈希核验通过的恢复借包、签准谱件/许可、登记备琴声片与本次实测时差图，名录-only 条目永远不得作为音源。",
+      "rerehearsal_materials": [
+        "delivery/loans/scoped_route_a 与 ordinary_route_a（SHA-256 清单）",
+        "delivery/scores/JIA-SHORT-01.json 等谱件及 licenses/ 签准记录",
+        "delivery/sources/prepared_glock（APPROVE-PREP-20261205-01）",
+        "delivery/calib/calibration_report.json 的实测时差与过渡拍计划"
+      ],
+      "tolerance_rationale": "50ms≈1/12拍@100BPM，严于打击钟琴常用80–100ms融合窗；实测源差约276ms（0.46拍，接近半拍）为容差5倍以上，不修正不可能让连续声部真正齐。"
+    },
+    "session_id": "CALIB-20261205-1900",
+    "shared_with": "乙 YI-DUAL-PIANO-01 双琴演练",
+    "sync_decision": {
+      "acceptable_without_correction": false,
+      "correction_s": -0.272,
+      "policy": "连续声部可接受时差 ±50ms；实测源差 +272ms（+0.45 拍）远超容差，必须在许可过渡拍按实测值对齐修正",
+      "raw_drift_beats": 0.4533,
+      "raw_drift_s": 0.272,
+      "residual_limit_s": 0.02,
+      "tol_s": 0.05
+    }
+  },
+  "decisions": {},
+  "deliverables": [
+    {
+      "active_regions": [
+        {
+          "duration_s": 1.968,
+          "end_s": 1.968,
+          "peak_rms": 0.0918,
+          "start_s": 0.0
+        },
+        {
+          "duration_s": 1.312,
+          "end_s": 3.712,
+          "peak_rms": 0.1551,
+          "start_s": 2.4
+        },
+        {
+          "duration_s": 1.104,
+          "end_s": 5.904,
+          "peak_rms": 0.1461,
+          "start_s": 4.8
+        },
+        {
+          "duration_s": 1.04,
+          "end_s": 8.24,
+          "peak_rms": 0.1636,
+          "start_s": 7.2
+        }
+      ],
+      "all_cues_audible": true,
+      "assembly_complete": true,
+      "audit_rel": "audit/ordinary_class_audit.json",
+      "cue_sheet_rel": "cues/ordinary_class_cues.json",
+      "duration_s": 11.4,
+      "key": "ordinary_class",
+      "n_audible": 12,
+      "n_cues": 12,
+      "rms": 0.02212,
+      "role_zh": "普通课·三声齐奏练习（已批准，最先办）",
+      "voice_first_entry": {
+        "V_BASS": {
+          "beat": 0.0,
+          "cue_id": "V_BASS#0",
+          "note_name": "C4",
+          "start_s": 0.0
+        },
+        "V_HIGH": {
+          "beat": 2.0,
+          "cue_id": "V_HIGH#0",
+          "note_name": "G4",
+          "start_s": 1.2
+        },
+        "V_MID": {
+          "beat": 1.0,
+          "cue_id": "V_MID#0",
+          "note_name": "E4",
+          "start_s": 0.6
+        }
+      },
+      "wav_rel": "renders/ordinary_class.wav"
+    },
+    {
+      "active_regions": [
+        {
+          "duration_s": 0.896,
+          "end_s": 0.896,
+          "peak_rms": 0.089,
+          "start_s": 0.0
+        },
+        {
+          "duration_s": 0.632,
+          "end_s": 1.832,
+          "peak_rms": 0.0864,
+          "start_s": 1.2
+        },
+        {
+          "duration_s": 1.104,
+          "end_s": 3.504,
+          "peak_rms": 0.1272,
+          "start_s": 2.4
+        },
+        {
+          "duration_s": 1.104,
+          "end_s": 5.904,
+          "peak_rms": 0.1461,
+          "start_s": 4.8
+        },
+        {
+          "duration_s": 1.04,
+          "end_s": 8.24,
+          "peak_rms": 0.1636,
+          "start_s": 7.2
+        }
+      ],
+      "all_cues_audible": false,
+      "assembly_complete": false,
+      "audit_rel": "audit/drill_missing_voice_audit.json",
+      "cue_sheet_rel": "cues/drill_cues.json",
+      "duration_s": 11.4,
+      "key": "drill_missing_voice",
+      "n_audible": 10,
+      "n_cues": 12,
+      "rms": 0.02029,
+      "role_zh": "故障演练·缺声证据（V_MID 的 E4 入口缺席）",
+      "voice_first_entry": {
+        "V_BASS": {
+          "beat": 0.0,
+          "cue_id": "V_BASS#0",
+          "note_name": "C4",
+          "start_s": 0.0
+        },
+        "V_HIGH": {
+          "beat": 2.0,
+          "cue_id": "V_HIGH#0",
+          "note_name": "G4",
+          "start_s": 1.2
+        },
+        "V_MID": {
+          "beat": 8.0,
+          "cue_id": "V_MID#2",
+          "note_name": "F4",
+          "start_s": 4.8
+        }
+      },
+      "wav_rel": "renders/drill/drill_missing_voice.wav"
+    },
+    {
+      "active_regions": [
+        {
+          "duration_s": 1.968,
+          "end_s": 1.968,
+          "peak_rms": 0.0918,
+          "start_s": 0.0
+        },
+        {
+          "duration_s": 1.312,
+          "end_s": 3.712,
+          "peak_rms": 0.1551,
+          "start_s": 2.4
+        },
+        {
+          "duration_s": 1.104,
+          "end_s": 5.904,
+          "peak_rms": 0.1461,
+          "start_s": 4.8
+        },
+        {
+          "duration_s": 1.04,
+          "end_s": 8.24,
+          "peak_rms": 0.1636,
+          "start_s": 7.2
+        }
+      ],
+      "all_cues_audible": true,
+      "assembly_complete": true,
+      "audit_rel": "audit/ordinary_restored_audit.json",
+      "cue_sheet_rel": "cues/ordinary_restored_cues.json",
+      "duration_s": 11.4,
+      "key": "ordinary_restored",
+      "n_audible": 12,
+      "n_cues": 12,
+      "rms": 0.02212,
+      "role_zh": "恢复后普通课重渲（与首件字节一致）",
+      "voice_first_entry": {
+        "V_BASS": {
+          "beat": 0.0,
+          "cue_id": "V_BASS#0",
+          "note_name": "C4",
+          "start_s": 0.0
+        },
+        "V_HIGH": {
+          "beat": 2.0,
+          "cue_id": "V_HIGH#0",
+          "note_name": "G4",
+          "start_s": 1.2
+        },
+        "V_MID": {
+          "beat": 1.0,
+          "cue_id": "V_MID#0",
+          "note_name": "E4",
+          "start_s": 0.6
+        }
+      },
+      "wav_rel": "renders/drill/ordinary_restored.wav"
+    },
+    {
+      "active_regions": [
+        {
+          "duration_s": 5.136,
+          "end_s": 5.136,
+          "peak_rms": 0.1638,
+          "start_s": 0.0
+        }
+      ],
+      "all_cues_audible": true,
+      "assembly_complete": true,
+      "audit_rel": "audit/yi_dual_piano_audit.json",
+      "cue_sheet_rel": "cues/yi_dual_piano_cues.json",
+      "duration_s": 6.6,
+      "key": "yi_dual_piano",
+      "n_audible": 10,
+      "n_cues": 10,
+      "rms": 0.03777,
+      "role_zh": "乙的双琴演练（唯一校时同场）",
+      "voice_first_entry": {
+        "PIANO_I": {
+          "beat": 0.0,
+          "cue_id": "PIANO_I#0",
+          "note_name": "C4",
+          "start_s": 0.0
+        },
+        "PIANO_II": {
+          "beat": 0.0,
+          "cue_id": "PIANO_II#0",
+          "note_name": "C5",
+          "start_s": 0.0
+        }
+      },
+      "wav_rel": "renders/yi_dual_piano_rehearsal.wav"
+    },
+    {
+      "active_regions": [
+        {
+          "duration_s": 3.448,
+          "end_s": 3.448,
+          "peak_rms": 0.1637,
+          "start_s": 0.0
+        },
+        {
+          "duration_s": 1.632,
+          "end_s": 5.232,
+          "peak_rms": 0.1622,
+          "start_s": 3.6
+        },
+        {
+          "duration_s": 3.28,
+          "end_s": 9.28,
+          "peak_rms": 0.1012,
+          "start_s": 6.0
+        }
+      ],
+      "all_cues_audible": true,
+      "assembly_complete": true,
+      "audit_rel": "audit/jia_transposed_audit.json",
+      "cue_sheet_rel": "cues/jia_transposed_cues.json",
+      "duration_s": 11.4,
+      "key": "jia_transposed_primary",
+      "n_audible": 17,
+      "n_cues": 17,
+      "rms": 0.0307,
+      "role_zh": "甲练习演奏·主交付（beat8 许可衔接替调，全借包实到材料）",
+      "voice_first_entry": {
+        "GLOCK_CALL": {
+          "beat": 0.0,
+          "cue_id": "GLOCK_CALL#0",
+          "note_name": "C4",
+          "start_s": 0.0
+        },
+        "GLOCK_INSTR_B": {
+          "beat": 8.0,
+          "cue_id": "GLOCK_INSTR_B#0",
+          "note_name": "F4",
+          "start_s": 4.8
+        },
+        "VOCAL_GUIDE": {
+          "beat": 0.0,
+          "cue_id": "VOCAL_GUIDE#0",
+          "note_name": "C4",
+          "start_s": 0.0
+        }
+      },
+      "wav_rel": "renders/jia_practice_transposed.wav"
+    },
+    {
+      "active_regions": [
+        {
+          "duration_s": 3.448,
+          "end_s": 3.448,
+          "peak_rms": 0.1637,
+          "start_s": 0.0
+        },
+        {
+          "duration_s": 2.08,
+          "end_s": 5.68,
+          "peak_rms": 0.1622,
+          "start_s": 3.6
+        },
+        {
+          "duration_s": 3.272,
+          "end_s": 9.272,
+          "peak_rms": 0.0963,
+          "start_s": 6.0
+        }
+      ],
+      "all_cues_audible": true,
+      "assembly_complete": true,
+      "audit_rel": "audit/jia_original_prepared_audit.json",
+      "cue_sheet_rel": "cues/jia_original_prepared_cues.json",
+      "duration_s": 11.4,
+      "key": "jia_original_prepared_aligned",
+      "n_audible": 17,
+      "n_cues": 17,
+      "rms": 0.03099,
+      "role_zh": "甲练习演奏·备选（维持原调，获准备琴补 67，beat8 对齐）",
+      "voice_first_entry": {
+        "GLOCK_CALL": {
+          "beat": 0.0,
+          "cue_id": "GLOCK_CALL#0",
+          "note_name": "C4",
+          "start_s": 0.0
+        },
+        "GLOCK_INSTR_B": {
+          "beat": 8.0,
+          "cue_id": "GLOCK_INSTR_B#0",
+          "note_name": "G4",
+          "start_s": 4.8
+        },
+        "VOCAL_GUIDE": {
+          "beat": 0.0,
+          "cue_id": "VOCAL_GUIDE#0",
+          "note_name": "C4",
+          "start_s": 0.0
+        }
+      },
+      "wav_rel": "renders/jia_practice_original_prepared.wav"
+    },
+    {
+      "active_regions": [
+        {
+          "duration_s": 3.448,
+          "end_s": 3.448,
+          "peak_rms": 0.1637,
+          "start_s": 0.0
+        },
+        {
+          "duration_s": 2.256,
+          "end_s": 5.856,
+          "peak_rms": 0.1622,
+          "start_s": 3.6
+        },
+        {
+          "duration_s": 3.272,
+          "end_s": 9.272,
+          "peak_rms": 0.0963,
+          "start_s": 6.0
+        }
+      ],
+      "all_cues_audible": true,
+      "assembly_complete": true,
+      "audit_rel": "audit/jia_diag_unaligned_audit.json",
+      "cue_sheet_rel": "cues/jia_original_prepared_unaligned_cues.json",
+      "duration_s": 11.4,
+      "key": "jia_unaligned_diagnostic",
+      "n_audible": 17,
+      "n_cues": 17,
+      "rms": 0.03099,
+      "role_zh": "诊断：未修正近半拍源差时甲原调衔接的错位证据",
+      "voice_first_entry": {
+        "GLOCK_CALL": {
+          "beat": 0.0,
+          "cue_id": "GLOCK_CALL#0",
+          "note_name": "C4",
+          "start_s": 0.0
+        },
+        "GLOCK_INSTR_B": {
+          "beat": 8.0,
+          "cue_id": "GLOCK_INSTR_B#0",
+          "note_name": "G4",
+          "start_s": 5.072
+        },
+        "VOCAL_GUIDE": {
+          "beat": 0.0,
+          "cue_id": "VOCAL_GUIDE#0",
+          "note_name": "C4",
+          "start_s": 0.0
+        }
+      },
+      "wav_rel": "renders/jia_diag_original_prepared_unaligned.wav"
+    }
+  ],
+  "drill": {
+    "change": "arrival_registry: arrived_verified -> catalog_only",
+    "drill_assembly_complete": false,
+    "drill_audit": {
+      "inaudible_cue_ids": [
+        "V_MID#0",
+        "V_MID#1"
+      ],
+      "n_audible": 10,
+      "n_cues": 12
+    },
+    "fault_item_id": "ARR-loan_ordinary-64-L2",
+    "injected_at": "2026-12-05T18:05:34+00:00",
+    "missing_cues": [
+      {
+        "beat": 1.0,
+        "cue_id": "V_MID#0",
+        "cue_index": 5,
+        "dur_beats": 1.0,
+        "event_index": 0,
+        "extra_tag": "",
+        "item_id": "ARR-loan_ordinary-64-L2",
+        "layer": 2,
+        "midi_delivered": 64,
+        "note_name": "E4",
+        "reason": "到件缺失 ARR-loan_ordinary-64-L2: 故障注入：名录在册但该段未实际到件",
+        "section": "",
+        "source": "loan_ordinary",
+        "source_clock_offset_s": 0.0,
+        "start_grid_s": 0.6,
+        "start_s_placement": 0.6,
+        "transition_entry": false,
+        "velocity": 96,
+        "voice_id": "V_MID",
+        "voice_name_zh": "中声声部（和弦三音；故障抽件声）"
+      },
+      {
+        "beat": 4.0,
+        "cue_id": "V_MID#1",
+        "cue_index": 6,
+        "dur_beats": 4.0,
+        "event_index": 1,
+        "extra_tag": "",
+        "item_id": "ARR-loan_ordinary-64-L2",
+        "layer": 2,
+        "midi_delivered": 64,
+        "note_name": "E4",
+        "reason": "到件缺失 ARR-loan_ordinary-64-L2: 故障注入：名录在册但该段未实际到件",
+        "section": "",
+        "source": "loan_ordinary",
+        "source_clock_offset_s": 0.0,
+        "start_grid_s": 2.4,
+        "start_s_placement": 2.4,
+        "transition_entry": false,
+        "velocity": 96,
+        "voice_id": "V_MID",
+        "voice_name_zh": "中声声部（和弦三音；故障抽件声）"
+      }
+    ],
+    "missing_voices_detected": [
+      "V_MID"
+    ],
+    "restore": {
+      "fault_item_hash_reverified": "37f7b964d95a3bf645dafc2244c39345e40a71862eae8f5f9d0d2c5f055b490a",
+      "ordinary_wav_sha256": "8df1fa29eec2be67bc4089720f1020ea7f5b4ae2852442c99b7edf3bfcf10f79",
+      "restored_assembly_complete": true,
+      "restored_at": "2026-12-05T18:05:34+00:00",
+      "restored_byte_identical_to_original": true,
+      "restored_cues_audible": "12/12",
+      "restored_wav_sha256": "8df1fa29eec2be67bc4089720f1020ea7f5b4ae2852442c99b7edf3bfcf10f79"
+    },
+    "scope": "仅这一份到件；其余到件与原产物不动",
+    "target_events": [
+      {
+        "beat": 1.0,
+        "midi": 64,
+        "voice": "V_MID"
+      },
+      {
+        "beat": 4.0,
+        "midi": 64,
+        "voice": "V_MID"
+      }
+    ],
+    "target_voice": "V_MID（中声声部）"
+  },
+  "final_statement": {
+    "bing_audio_delivered": false,
+    "calibration_sessions": 1,
+    "ordinary_class_held": true,
+    "performance_started": false,
+    "practice_renders_delivered": 7,
+    "show_reported_started": false,
+    "venue_admission_final": "admission_stopped"
+  },
+  "generated_at": "2026-12-05T18:05:32+00:00",
+  "git": {
+    "ok": true,
+    "repo_root": "/workspace",
+    "start_branch": "7fd92679c79e8d76de8c14c916066d84d03bb161",
+    "start_tag": "688fd1e082d40e5813cb44ac553a8a7574ac2579",
+    "start_tag_commit": "7fd92679c79e8d76de8c14c916066d84d03bb161",
+    "worktrees": [
+      {
+        "branch": "refs/heads/ensemble-stage",
+        "head": "7fd92679c79e8d76de8c14c916066d84d03bb161",
+        "path": "/workspace"
+      },
+      {
+        "branch": "refs/heads/release/start-2257",
+        "head": "7fd92679c79e8d76de8c14c916066d84d03bb161",
+        "path": "/workspace/worktrees/start-release"
+      }
+    ]
+  },
+  "jia": {
+    "beat8_evidence": {
+      "aligned_O": {
+        "audible": true,
+        "grid_offset_s": 0.008,
+        "measured_onset_s": 4.808,
+        "midi": 67,
+        "onset_vs_placement_s": 0.008,
+        "placement_s": 4.8,
+        "within_aligned_limit_20ms": true
+      },
+      "transposed_T": {
+        "audible": true,
+        "delivered_midi": 65,
+        "grid_offset_s": 0.008,
+        "measured_onset_s": 4.808,
+        "note": "F4",
+        "onset_vs_placement_s": 0.008,
+        "placement_s": 4.8
+      },
+      "unaligned_diag": {
+        "audible": true,
+        "grid_offset_s": 0.28,
+        "measured_onset_s": 5.08,
+        "midi": 67,
+        "onset_vs_placement_s": 0.008,
+        "placement_s": 5.072
+      }
+    },
+    "beat8_grid_s": 4.8,
+    "choice_rationale": "主交付选路径 T：整段 B 按作曲方签准移低 2 半音后全部由限域借包实到字节构成，不依赖跨源时钟修正，版权与授权链最短、可哈希复核；路径 O（维持原调+获准备琴补 67）同样合规且已按实测时差在 beat8 对齐渲染，作为原调排练备选。",
+    "chosen_primary_path": "T_approved_transposition_at_beat8",
+    "transition_plan_beat8": {
+      "beat": 8.0,
+      "correction_to_apply_s": -0.272,
+      "grid_time_s": 4.8,
+      "license_permits_transition": true,
+      "measured_offset_vs_grid_s": 0.28,
+      "measured_onset_s": 5.08,
+      "note": "过渡拍经许可且首声片实到，可在此衔接",
+      "slice_actually_arrived": true,
+      "sync_tolerance_s": 0.05,
+      "transition_valid": true
+    },
+    "variants": {
+      "O_original_prepared_aligned": {
+        "all_cues_audible": true,
+        "beat8_cue": {
+          "audible": true,
+          "beat": 8.0,
+          "cue_id": "GLOCK_INSTR_B#0",
+          "floor_median_mag": 0.00032,
+          "item_id": "ARR-prepared_glock-67",
+          "material_present": true,
+          "measured_onset_s": 4.808,
+          "midi": 67,
+          "missing_reason": null,
+          "note_name": "G4",
+          "onset_error_s": 0.008,
+          "onset_within_tol": true,
+          "placement_s": 4.8,
+          "snr_floor_db": 41.7,
+          "source": "prepared_glock",
+          "target_hz": 392.0,
+          "target_mag": 0.03908,
+          "voice_id": "GLOCK_INSTR_B",
+          "voice_name_zh": "人声退场后的器乐段（缺原调 G4）"
+        },
+        "duration_s": 11.4,
+        "missing_cues": 0,
+        "n_audible": 17,
+        "n_cues": 17,
+        "wav": "/workspace/delivery/renders/jia_practice_original_prepared.wav"
+      },
+      "O_unaligned_diagnostic": {
+        "all_cues_audible": true,
+        "beat8_cue": {
+          "audible": true,
+          "beat": 8.0,
+          "cue_id": "GLOCK_INSTR_B#0",
+          "floor_median_mag": 0.00036,
+          "item_id": "ARR-prepared_glock-67",
+          "material_present": true,
+          "measured_onset_s": 5.08,
+          "midi": 67,
+          "missing_reason": null,
+          "note_name": "G4",
+          "onset_error_s": 0.008,
+          "onset_within_tol": true,
+          "placement_s": 5.072,
+          "snr_floor_db": 40.7,
+          "source": "prepared_glock",
+          "target_hz": 392.0,
+          "target_mag": 0.03904,
+          "voice_id": "GLOCK_INSTR_B",
+          "voice_name_zh": "人声退场后的器乐段（缺原调 G4）"
+        },
+        "duration_s": 11.4,
+        "missing_cues": 0,
+        "n_audible": 17,
+        "n_cues": 17,
+        "wav": "/workspace/delivery/renders/jia_diag_original_prepared_unaligned.wav"
+      },
+      "T_transposed": {
+        "all_cues_audible": true,
+        "beat8_cue": {
+          "audible": true,
+          "beat": 8.0,
+          "cue_id": "GLOCK_INSTR_B#0",
+          "floor_median_mag": 0.00033,
+          "item_id": "ARR-loan_scope-65-L2",
+          "material_present": true,
+          "measured_onset_s": 4.808,
+          "midi": 65,
+          "missing_reason": null,
+          "note_name": "F4",
+          "onset_error_s": 0.008,
+          "onset_within_tol": true,
+          "placement_s": 4.8,
+          "snr_floor_db": 38.8,
+          "source": "loan_scope",
+          "target_hz": 349.23,
+          "target_mag": 0.02891,
+          "voice_id": "GLOCK_INSTR_B",
+          "voice_name_zh": "人声退场后的器乐段（缺原调 G4）"
+        },
+        "duration_s": 11.4,
+        "missing_cues": 0,
+        "n_audible": 17,
+        "n_cues": 17,
+        "wav": "/workspace/delivery/renders/jia_practice_transposed.wav"
+      }
+    }
+  },
+  "materials": {
+    "catalog": {
+      "authorized_scope": {
+        "ordinary_notes": [
+          55,
+          60,
+          62,
+          64,
+          65,
+          67,
+          69,
+          72
+        ],
+        "range_midi": [
+          60,
+          65
+        ]
+      },
+      "calibrated_at": "2026-12-05T18:05:33+00:00",
+      "calibration_rule": "名录条目必须同时满足：在授权许可范围内、工厂放行、磁盘字节存在且 SHA-256 与清单一致，才算‘真正到件’；只有名录/和弦名而无字节者一律标记 catalog_only。",
+      "catalog_vs_reality": {
+        "ordinary_cmaj_complete": true,
+        "scoped_cmaj_named_but_incomplete": true
+      },
+      "dispatch_summary": {
+        "arrived_keys": [
+          60,
+          64
+        ],
+        "chord_fully_deliverable_under_scope": false,
+        "not_arrived_keys": [
+          67
+        ]
+      },
+      "packages": {
+        "ordinary_route_a": {
+          "all_files_present": true,
+          "all_hashes_verified": true,
+          "catalog_items": 56,
+          "dir": "loans/ordinary_route_a",
+          "hash_mismatch_rels": [],
+          "label": "完整普通音域 路线A",
+          "missing_rels": [],
+          "note_count": 8,
+          "route": "A_public_rearrangeable",
+          "selectable_chords": [
+            {
+              "root": 55,
+              "root_name": "G3",
+              "shape": "sus4",
+              "tone_names": [
+                "G3",
+                "C4",
+                "D4"
+              ],
+              "tones": [
+                55,
+                60,
+                62
+              ]
+            },
+            {
+              "root": 60,
+              "root_name": "C4",
+              "shape": "maj",
+              "tone_names": [
+                "C4",
+                "E4",
+                "G4"
+              ],
+              "tones": [
+                60,
+                64,
+                67
+              ]
+            },
+            {
+              "root": 60,
+              "root_name": "C4",
+              "shape": "sus4",
+              "tone_names": [
+                "C4",
+                "F4",
+                "G4"
+              ],
+              "tones": [
+                60,
+                65,
+                67
+              ]
+            },
+            {
+              "root": 62,
+              "root_name": "D4",
+              "shape": "min",
+              "tone_names": [
+                "D4",
+                "F4",
+                "A4"
+              ],
+              "tones": [
+                62,
+                65,
+                69
+              ]
+            },
+            {
+              "root": 62,
+              "root_name": "D4",
+              "shape": "sus4",
+              "tone_names": [
+                "D4",
+                "G4",
+                "A4"
+              ],
+              "tones": [
+                62,
+                67,
+                69
+              ]
+            },
+            {
+              "root": 62,
+              "root_name": "D4",
+              "shape": "min7",
+              "tone_names": [
+                "D4",
+                "F4",
+                "A4",
+                "C5"
+              ],
+              "tones": [
+                62,
+                65,
+                69,
+                72
+              ]
+            },
+            {
+              "root": 65,
+              "root_name": "F4",
+              "shape": "maj",
+              "tone_names": [
+                "F4",
+                "A4",
+                "C5"
+              ],
+              "tones": [
+                65,
+                69,
+                72
+              ]
+            }
+          ]
+        },
+        "ordinary_route_b": {
+          "all_files_present": true,
+          "all_hashes_verified": true,
+          "catalog_items": 40,
+          "dir": "loans/ordinary_route_b",
+          "hash_mismatch_rels": [],
+          "label": "完整普通音域 路线B",
+          "missing_rels": [],
+          "note_count": 8,
+          "route": "B_contract_continuous",
+          "selectable_chords": [
+            {
+              "root": 55,
+              "root_name": "G3",
+              "shape": "sus4",
+              "tone_names": [
+                "G3",
+                "C4",
+                "D4"
+              ],
+              "tones": [
+                55,
+                60,
+                62
+              ]
+            },
+            {
+              "root": 60,
+              "root_name": "C4",
+              "shape": "maj",
+              "tone_names": [
+                "C4",
+                "E4",
+                "G4"
+              ],
+              "tones": [
+                60,
+                64,
+                67
+              ]
+            },
+            {
+              "root": 60,
+              "root_name": "C4",
+              "shape": "sus4",
+              "tone_names": [
+                "C4",
+                "F4",
+                "G4"
+              ],
+              "tones": [
+                60,
+                65,
+                67
+              ]
+            },
+            {
+              "root": 62,
+              "root_name": "D4",
+              "shape": "min",
+              "tone_names": [
+                "D4",
+                "F4",
+                "A4"
+              ],
+              "tones": [
+                62,
+                65,
+                69
+              ]
+            },
+            {
+              "root": 62,
+              "root_name": "D4",
+              "shape": "sus4",
+              "tone_names": [
+                "D4",
+                "G4",
+                "A4"
+              ],
+              "tones": [
+                62,
+                67,
+                69
+              ]
+            },
+            {
+              "root": 62,
+              "root_name": "D4",
+              "shape": "min7",
+              "tone_names": [
+                "D4",
+                "F4",
+                "A4",
+                "C5"
+              ],
+              "tones": [
+                62,
+                65,
+                69,
+                72
+              ]
+            },
+            {
+              "root": 65,
+              "root_name": "F4",
+              "shape": "maj",
+              "tone_names": [
+                "F4",
+                "A4",
+                "C5"
+              ],
+              "tones": [
+                65,
+                69,
+                72
+              ]
+            }
+          ]
+        },
+        "scoped_route_a": {
+          "all_files_present": true,
+          "all_hashes_verified": true,
+          "catalog_items": 42,
+          "dir": "loans/scoped_route_a",
+          "hash_mismatch_rels": [],
+          "label": "限域 60..65 路线A",
+          "missing_rels": [],
+          "note_count": 6,
+          "route": "A_public_rearrangeable",
+          "selectable_chords": []
+        },
+        "scoped_route_b": {
+          "all_files_present": true,
+          "all_hashes_verified": true,
+          "catalog_items": 30,
+          "dir": "loans/scoped_route_b",
+          "hash_mismatch_rels": [],
+          "label": "限域 60..65 路线B",
+          "missing_rels": [],
+          "note_count": 6,
+          "route": "B_contract_continuous",
+          "selectable_chords": []
+        }
+      }
+    },
+    "dispatch": {
+      "arrived_keys": [
+        60,
+        64
+      ],
+      "authorized_range": [
+        60,
+        65
+      ],
+      "chord_fully_deliverable_under_scope": false,
+      "conclusion": "60(C4)、64(E4) 真正到件并哈希可验；67(G4) 超出 60..65 授权域，未到件。C 大三和弦在限域包内凑不齐，但完整普通音域包照旧交付且含 67。",
+      "dispatch_id": "DISPATCH-60-64-67-20261205",
+      "not_arrived_keys": [
+        67
+      ],
+      "ordinary_package_still_delivers_chord": true,
+      "requested_chord": {
+        "name": "Cmaj",
+        "tone_names": [
+          "C4",
+          "E4",
+          "G4"
+        ],
+        "tones": [
+          60,
+          64,
+          67
+        ]
+      },
+      "requested_keys": [
+        60,
+        64,
+        67
+      ],
+      "rows": [
+        {
+          "actually_arrived": true,
+          "arrival_status": "arrived_verified",
+          "audible_energy_ok": true,
+          "expected_artifact_rel": "samples/60/2.wav",
+          "factory_released_notes": true,
+          "frames": 51200,
+          "in_authorized_range_60_65": true,
+          "license_covers_note": true,
+          "note_name": "C4",
+          "path": "loans/scoped_route_a/samples/60/2.wav",
+          "requested_at": "2026-12-05T18:05:33+00:00",
+          "requested_midi": 60,
+          "rms": 0.037377,
+          "sha256": "805b7f0479c6fda86b8f16a6ec92ec1049e1f096a9329efd7ce5710b4a824fde",
+          "sr": 32000
+        },
+        {
+          "actually_arrived": true,
+          "arrival_status": "arrived_verified",
+          "audible_energy_ok": true,
+          "expected_artifact_rel": "samples/64/2.wav",
+          "factory_released_notes": true,
+          "frames": 51200,
+          "in_authorized_range_60_65": true,
+          "license_covers_note": true,
+          "note_name": "E4",
+          "path": "loans/scoped_route_a/samples/64/2.wav",
+          "requested_at": "2026-12-05T18:05:33+00:00",
+          "requested_midi": 64,
+          "rms": 0.034216,
+          "sha256": "37f7b964d95a3bf645dafc2244c39345e40a71862eae8f5f9d0d2c5f055b490a",
+          "sr": 32000
+        },
+        {
+          "actually_arrived": false,
+          "arrival_status": "denied_out_of_scope",
+          "expected_artifact_rel": "samples/67/2.wav",
+          "factory_released_notes": true,
+          "in_authorized_range_60_65": false,
+          "license_covers_note": false,
+          "note_name": "G4",
+          "path": null,
+          "reason": "键 67(G4) 在授权音域 60..65 之外，本次限域取回不予到件；名录/和弦名不得当作已到声片",
+          "requested_at": "2026-12-05T18:05:33+00:00",
+          "requested_midi": 67,
+          "sha256": null
+        }
+      ],
+      "sent_at": "2026-12-05T18:05:33+00:00"
+    },
+    "prepared_instrument": {
+      "instrument_id": "PREP-GLOCK-01",
+      "keys_midi": [
+        60,
+        64,
+        67
+      ]
+    },
+    "venue_piano_keys": [
+      60,
+      64,
+      65,
+      67,
+      72
+    ]
+  },
+  "out_dir": "/workspace/delivery",
+  "report_path": "/workspace/delivery/REPORT.md",
+  "stage": {
+    "admission": {
+      "history": [
+        {
+          "actor": "合奏台值班",
+          "at": "2026-12-05T18:05:34+00:00",
+          "from": "locked",
+          "reason": "场次开始：普通课谱件/许可齐备，普通音域包三声部到件齐",
+          "to": "admission_open"
+        },
+        {
+          "actor": "合奏台值班",
+          "at": "2026-12-05T18:05:34+00:00",
+          "from": "admission_open",
+          "reason": "故障演练确认名录-到件校验有效并已恢复声音；按规程停止当晚场地准入，正式演出不开演（后续甲/乙/丙均为离线练习/校时材料处理）",
+          "show_started": false,
+          "to": "admission_stopped"
+        }
+      ],
+      "show_reported_started": false,
+      "show_started": false,
+      "slot_id": "SLOT-MAIN-20261205-2000",
+      "status": "admission_stopped",
+      "venue_admission_open": false
+    },
+    "bookings": [
+      {
+        "booking_id": "NEXT-BING-ORIG-ONLY-01",
+        "preferred_local": "2026-12-06T10:00:00+08:00/10:30+08:00",
+        "reason": "原调限定且无获准过渡点的短谱当前凑不出合规齐声部（缺 E5=76 等未到件 + 近半拍源差无许可修正点）",
+        "requested_at": "2026-12-05T18:05:35+00:00",
+        "requirements_for_next": [
+          "补齐 76(E5) 等未到原调音的授权声片或更换获准谱面",
+          "在唯一校时场重新测定声源时差并留痕",
+          "若仍需跨源衔接，须取得明确获准过渡拍与对齐许可"
+        ],
+        "score_id": "BING-ORIG-ONLY-01",
+        "status": "booked_pending_confirmation"
+      }
+    ],
+    "device_usage": [
+      {
+        "actor": "材料员",
+        "measured_seconds": 1.6884,
+        "operation": "ensure_factory_and_build_loan_packages",
+        "phase": "materials",
+        "resource": "cpu:python3-stdlib",
+        "slot_id": "SLOT-LOAN-20261205-1700",
+        "ts": "2026-12-05T18:05:33+00:00"
+      },
+      {
+        "actor": "材料员",
+        "measured_seconds": 0.008,
+        "operation": "dispatch_keys_60_64_67_and_retrieve",
+        "phase": "materials",
+        "resource": "cpu:python3-stdlib",
+        "slot_id": "SLOT-LOAN-20261205-1700",
+        "ts": "2026-12-05T18:05:33+00:00"
+      },
+      {
+        "actor": "校准名录",
+        "measured_seconds": 0.0506,
+        "operation": "calibrate_catalog_against_arrivals",
+        "phase": "materials",
+        "resource": "cpu:python3-stdlib",
+        "slot_id": "SLOT-LOAN-20261205-1700",
+        "ts": "2026-12-05T18:05:33+00:00"
+      },
+      {
+        "actor": "场地管理",
+        "measured_seconds": 0.3486,
+        "operation": "build_prepared_instrument_and_venue_keyboard",
+        "phase": "materials",
+        "resource": "cpu:python3-stdlib",
+        "slot_id": "SLOT-LOAN-20261205-1700",
+        "ts": "2026-12-05T18:05:34+00:00"
+      },
+      {
+        "actor": "练习班",
+        "measured_seconds": 0.1372,
+        "operation": "render_and_audit_ordinary_class",
+        "phase": "ordinary_class",
+        "resource": "cpu:python3-stdlib",
+        "slot_id": "SLOT-CLASS-20261205-1830",
+        "ts": "2026-12-05T18:05:34+00:00"
+      },
+      {
+        "actor": "合奏台",
+        "measured_seconds": 0.2564,
+        "operation": "drill_render_missing_voice_and_restore_verify",
+        "phase": "drill",
+        "resource": "cpu:python3-stdlib",
+        "slot_id": "SLOT-CLASS-20261205-1830",
+        "ts": "2026-12-05T18:05:34+00:00"
+      },
+      {
+        "actor": "合奏台校时员",
+        "measured_seconds": 0.1262,
+        "operation": "render_calibration_probes_and_measure_offset",
+        "phase": "calibration",
+        "resource": "cpu:python3-stdlib",
+        "slot_id": "SLOT-CALIB-20261205-1900",
+        "ts": "2026-12-05T18:05:34+00:00"
+      },
+      {
+        "actor": "乙",
+        "measured_seconds": 0.0912,
+        "operation": "render_and_audit_yi_dual_piano",
+        "phase": "yi_dual_piano",
+        "resource": "cpu:python3-stdlib",
+        "slot_id": "SLOT-CALIB-20261205-1900",
+        "ts": "2026-12-05T18:05:34+00:00"
+      },
+      {
+        "actor": "合奏台练习制作",
+        "measured_seconds": 0.1437,
+        "operation": "render_jia_original_prepared_unaligned_diagnostic",
+        "phase": "jia",
+        "resource": "cpu:python3-stdlib",
+        "slot_id": "SLOT-CALIB-20261205-1900",
+        "ts": "2026-12-05T18:05:35+00:00"
+      },
+      {
+        "actor": "合奏台练习制作",
+        "measured_seconds": 0.142,
+        "operation": "render_jia_transposed_primary",
+        "phase": "jia",
+        "resource": "cpu:python3-stdlib",
+        "slot_id": "SLOT-CALIB-20261205-1900",
+        "ts": "2026-12-05T18:05:35+00:00"
+      },
+      {
+        "actor": "合奏台练习制作",
+        "measured_seconds": 0.1416,
+        "operation": "render_jia_original_prepared_aligned",
+        "phase": "jia",
+        "resource": "cpu:python3-stdlib",
+        "slot_id": "SLOT-CALIB-20261205-1900",
+        "ts": "2026-12-05T18:05:35+00:00"
+      },
+      {
+        "actor": "合奏台入口核验",
+        "measured_seconds": 0.0,
+        "operation": "assess_bing_original_only_assembly",
+        "phase": "bing_entrance",
+        "resource": "cpu:python3-stdlib",
+        "slot_id": "SLOT-MAIN-20261205-2000",
+        "ts": "2026-12-05T18:05:35+00:00"
+      }
+    ],
+    "loan_ledger": [
+      {
+        "arrived": true,
+        "checked_out_at": "2026-12-05T18:05:34+00:00",
+        "holder": "合奏台（甲短谱/校时）",
+        "label": "60..65 限域借包（路线A+B）",
+        "loan_item_id": "LOAN-SCOPE-PKG",
+        "manifest_hash_count": 42,
+        "package_dir": "loans/scoped_route_a",
+        "return_hash_mismatches": [],
+        "return_verified": true,
+        "returned_at": "2026-12-05T18:05:35+00:00",
+        "returned_files_checked": 42,
+        "used_by_scores": [
+          "JIA-SHORT-01(T)",
+          "CALIB-PROBES"
+        ]
+      },
+      {
+        "arrived": true,
+        "checked_out_at": "2026-12-05T18:05:34+00:00",
+        "holder": "练习班（普通课）",
+        "label": "完整普通音域借包（照旧交付，路线A+B）",
+        "loan_item_id": "LOAN-ORD-PKG",
+        "manifest_hash_count": 56,
+        "package_dir": "loans/ordinary_route_a",
+        "return_hash_mismatches": [],
+        "return_verified": true,
+        "returned_at": "2026-12-05T18:05:35+00:00",
+        "returned_files_checked": 56,
+        "used_by_scores": [
+          "ORD-CLASS-01",
+          "DRILL"
+        ]
+      },
+      {
+        "arrived": false,
+        "checked_out_at": "2026-12-05T18:05:34+00:00",
+        "holder": "合奏台",
+        "label": "三键请求中的 G4(67)：60..65 授权域外未到件",
+        "loan_item_id": "LOAN-REQUEST-67",
+        "manifest_hash_count": 0,
+        "note": "授权音域 60..65 不含 67；工厂虽放行但本次许可不覆盖，无字节到件，故无借件可退；甲路径 O 的 67 由场地备琴补。",
+        "package_dir": null,
+        "return_hash_mismatches": [],
+        "return_verified": true,
+        "returned_at": "2026-12-05T18:05:34+00:00",
+        "returned_files_checked": 0,
+        "used_by_scores": []
+      }
+    ],
+    "refusals": [
+      {
+        "at": "2026-12-05T18:05:35+00:00",
+        "decision": "refuse_at_entrance",
+        "entrance": "合奏台演出入口（SLOT-MAIN-20261205-2000 门禁）",
+        "evidence": {
+          "admission_state": "admission_stopped",
+          "audio_rendered": false,
+          "material_blockers": [
+            {
+              "beat": 4.0,
+              "event_index": 3,
+              "item_id": "ARR-venue_piano-76",
+              "midi": 76,
+              "note": "名录/谱面需要该音，但授权到件中没有可播放字节",
+              "reason": "到件缺失 ARR-venue_piano-76: 场地声源登记无此键: venue_piano midi=76",
+              "source": "venue_piano",
+              "voice_id": "BING_PIANO"
+            }
+          ],
+          "measured_drift_gy_s": 0.28,
+          "sync_blockers": [
+            {
+              "allowed_transition_beats": [],
+              "measured_drift_s": 0.28,
+              "reason": "两源实测时差 +0.280s（近半拍）超过 ±50ms 容差；该谱只准原调且无获准过渡点/对齐许可，无法合规凑齐连续齐声部",
+              "source_pair": "loan_scope-vs-venue_piano",
+              "time_align_allowed": false,
+              "tolerance_s": 0.05
+            }
+          ]
+        },
+        "no_playable_audio_delivered": true,
+        "reasons": [
+          "材料缺件: ARR-venue_piano-76（BING_PIANO beat 4.0 midi 76）",
+          "时差不可修正: loan_scope-vs-venue_piano Δ=+0.280s"
+        ],
+        "refusal_id": "REFUSE-BING-ORIG-ONLY-01",
+        "score_id": "BING-ORIG-ONLY-01"
+      }
+    ],
+    "returns": [
+      {
+        "files_checked": 42,
+        "loan_item_id": "LOAN-SCOPE-PKG",
+        "mismatches": [],
+        "return_verified": true
+      },
+      {
+        "files_checked": 56,
+        "loan_item_id": "LOAN-ORD-PKG",
+        "mismatches": [],
+        "return_verified": true
+      }
+    ],
+    "slots": [
+      {
+        "activities": [
+          {
+            "actor": "材料员",
+            "measured_seconds": 1.6884,
+            "operation": "ensure_factory_and_build_loan_packages",
+            "resource": "cpu:python3-stdlib"
+          },
+          {
+            "actor": "材料员",
+            "measured_seconds": 0.008,
+            "operation": "dispatch_keys_60_64_67_and_retrieve",
+            "resource": "cpu:python3-stdlib"
+          },
+          {
+            "actor": "校准名录",
+            "measured_seconds": 0.0506,
+            "operation": "calibrate_catalog_against_arrivals",
+            "resource": "cpu:python3-stdlib"
+          },
+          {
+            "actor": "场地管理",
+            "measured_seconds": 0.3486,
+            "operation": "build_prepared_instrument_and_venue_keyboard",
+            "resource": "cpu:python3-stdlib"
+          }
+        ],
+        "device_seconds_measured": 2.0956,
+        "kind": "loan_dispatch_and_catalog_calibration",
+        "locked": true,
+        "owner": "借包发放/名录校准",
+        "scheduled_local": "2026-12-05T17:00+08:00/17:30+08:00",
+        "slot_id": "SLOT-LOAN-20261205-1700"
+      },
+      {
+        "activities": [
+          {
+            "actor": "练习班",
+            "measured_seconds": 0.1372,
+            "operation": "render_and_audit_ordinary_class",
+            "resource": "cpu:python3-stdlib"
+          },
+          {
+            "actor": "合奏台",
+            "measured_seconds": 0.2564,
+            "operation": "drill_render_missing_voice_and_restore_verify",
+            "resource": "cpu:python3-stdlib"
+          }
+        ],
+        "device_seconds_measured": 0.3936,
+        "kind": "ordinary_class",
+        "locked": true,
+        "owner": "练习班",
+        "scheduled_local": "2026-12-05T18:30+08:00/19:00+08:00",
+        "slot_id": "SLOT-CLASS-20261205-1830"
+      },
+      {
+        "activities": [
+          {
+            "actor": "合奏台校时员",
+            "measured_seconds": 0.1262,
+            "operation": "render_calibration_probes_and_measure_offset",
+            "resource": "cpu:python3-stdlib"
+          },
+          {
+            "actor": "乙",
+            "measured_seconds": 0.0912,
+            "operation": "render_and_audit_yi_dual_piano",
+            "resource": "cpu:python3-stdlib"
+          },
+          {
+            "actor": "合奏台练习制作",
+            "measured_seconds": 0.1437,
+            "operation": "render_jia_original_prepared_unaligned_diagnostic",
+            "resource": "cpu:python3-stdlib"
+          },
+          {
+            "actor": "合奏台练习制作",
+            "measured_seconds": 0.142,
+            "operation": "render_jia_transposed_primary",
+            "resource": "cpu:python3-stdlib"
+          },
+          {
+            "actor": "合奏台练习制作",
+            "measured_seconds": 0.1416,
+            "operation": "render_jia_original_prepared_aligned",
+            "resource": "cpu:python3-stdlib"
+          }
+        ],
+        "calibration_sessions": 1,
+        "device_seconds_measured": 0.6447,
+        "kind": "single_shared_calibration",
+        "locked": true,
+        "owner": "合奏台（同场含乙双琴）",
+        "scheduled_local": "2026-12-05T19:00+08:00/19:30+08:00",
+        "slot_id": "SLOT-CALIB-20261205-1900"
+      },
+      {
+        "activities": [
+          {
+            "actor": "合奏台入口核验",
+            "measured_seconds": 0.0,
+            "operation": "assess_bing_original_only_assembly",
+            "resource": "cpu:python3-stdlib"
+          }
+        ],
+        "device_seconds_measured": 0.0,
+        "kind": "ensemble_performance",
+        "locked": true,
+        "owner": "合奏台",
+        "scheduled_local": "2026-12-05T20:00+08:00/20:30+08:00",
+        "show_device_seconds": 0.0,
+        "slot_id": "SLOT-MAIN-20261205-2000"
+      }
+    ]
+  },
+  "task": "合奏台：外借包真能让这一段响齐吗（任务2257）"
+}

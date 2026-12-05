@@ -1,0 +1,39 @@
+{
+  "at": "2026-12-05T18:05:35+00:00",
+  "decision": "refuse_at_entrance",
+  "entrance": "合奏台演出入口（SLOT-MAIN-20261205-2000 门禁）",
+  "evidence": {
+    "admission_state": "admission_stopped",
+    "audio_rendered": false,
+    "material_blockers": [
+      {
+        "beat": 4.0,
+        "event_index": 3,
+        "item_id": "ARR-venue_piano-76",
+        "midi": 76,
+        "note": "名录/谱面需要该音，但授权到件中没有可播放字节",
+        "reason": "到件缺失 ARR-venue_piano-76: 场地声源登记无此键: venue_piano midi=76",
+        "source": "venue_piano",
+        "voice_id": "BING_PIANO"
+      }
+    ],
+    "measured_drift_gy_s": 0.28,
+    "sync_blockers": [
+      {
+        "allowed_transition_beats": [],
+        "measured_drift_s": 0.28,
+        "reason": "两源实测时差 +0.280s（近半拍）超过 ±50ms 容差；该谱只准原调且无获准过渡点/对齐许可，无法合规凑齐连续齐声部",
+        "source_pair": "loan_scope-vs-venue_piano",
+        "time_align_allowed": false,
+        "tolerance_s": 0.05
+      }
+    ]
+  },
+  "no_playable_audio_delivered": true,
+  "reasons": [
+    "材料缺件: ARR-venue_piano-76（BING_PIANO beat 4.0 midi 76）",
+    "时差不可修正: loan_scope-vs-venue_piano Δ=+0.280s"
+  ],
+  "refusal_id": "REFUSE-BING-ORIG-ONLY-01",
+  "score_id": "BING-ORIG-ONLY-01"
+}

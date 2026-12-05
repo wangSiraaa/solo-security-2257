@@ -1,0 +1,45 @@
+{
+  "files": {
+    "60": {
+      "bytes": 128044,
+      "file": "sources/venue_keyboard/piano_60.wav",
+      "sha256": "e08112a91eb6d007ac3e6fc69ced8e3d2d03bfef4bf63d09219a762b01118dd9"
+    },
+    "64": {
+      "bytes": 128044,
+      "file": "sources/venue_keyboard/piano_64.wav",
+      "sha256": "4023d977e563cfcd432c1134a468d496ed27e17b32de824816861575aa5afb93"
+    },
+    "65": {
+      "bytes": 128044,
+      "file": "sources/venue_keyboard/piano_65.wav",
+      "sha256": "33647657a4ce7a64a3cb9b05543cf72132c5d5f34e0475d6c021827c2c518927"
+    },
+    "67": {
+      "bytes": 128044,
+      "file": "sources/venue_keyboard/piano_67.wav",
+      "sha256": "ba8013c184a5e83b9d0a412ff2a02f990afa48e575f2d174ce26c53c8d4a4145"
+    },
+    "72": {
+      "bytes": 128044,
+      "file": "sources/venue_keyboard/piano_72.wav",
+      "sha256": "942c557aa6022d5385e68268db7b36ad093b62480319c324c6465efb9bdea96c"
+    }
+  },
+  "keys_midi": [
+    60,
+    64,
+    65,
+    67,
+    72
+  ],
+  "name_zh": "场地键盘/乙双琴声源",
+  "ratio_override": {
+    "1": 1.0,
+    "2": 2.0,
+    "3": 3.0,
+    "4": 4.0
+  },
+  "source_id": "venue_piano",
+  "sr": 32000
+}

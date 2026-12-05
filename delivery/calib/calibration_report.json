@@ -1,0 +1,136 @@
+{
+  "beat_s": 0.6,
+  "bpm": 100.0,
+  "fixture_declared_drift_beats": 0.46,
+  "is_the_only_calibration_session": true,
+  "pair_G_vs_prepared_B": {
+    "onset": {
+      "drift_beats": 0.4533,
+      "drift_s": 0.272,
+      "matched_pairs": [
+        {
+          "delta_s": 0.272,
+          "index": 0,
+          "other_onset_s": 0.28,
+          "ref_onset_s": 0.008
+        },
+        {
+          "delta_s": 0.272,
+          "index": 1,
+          "other_onset_s": 0.88,
+          "ref_onset_s": 0.608
+        },
+        {
+          "delta_s": 0.272,
+          "index": 2,
+          "other_onset_s": 1.48,
+          "ref_onset_s": 1.208
+        },
+        {
+          "delta_s": 0.272,
+          "index": 3,
+          "other_onset_s": 2.08,
+          "ref_onset_s": 1.808
+        }
+      ],
+      "method": "onset_pair_median",
+      "other_onsets_s": [
+        0.28,
+        0.88,
+        1.48,
+        2.08
+      ],
+      "ref_onsets_s": [
+        0.008,
+        0.608,
+        1.208,
+        1.808
+      ],
+      "sr_other": 32000,
+      "sr_ref": 32000
+    },
+    "xcorr": {
+      "correlation": 0.2,
+      "drift_beats": 0.4533,
+      "drift_s": 0.272,
+      "lag_frames": 34,
+      "method": "envelope_xcorr"
+    }
+  },
+  "pair_G_vs_venue_Y": {
+    "onset": {
+      "drift_beats": 0.4667,
+      "drift_s": 0.28,
+      "matched_pairs": [
+        {
+          "delta_s": 0.272,
+          "index": 0,
+          "other_onset_s": 0.28,
+          "ref_onset_s": 0.008
+        },
+        {
+          "delta_s": 0.28,
+          "index": 1,
+          "other_onset_s": 0.888,
+          "ref_onset_s": 0.608
+        },
+        {
+          "delta_s": 0.272,
+          "index": 2,
+          "other_onset_s": 1.48,
+          "ref_onset_s": 1.208
+        },
+        {
+          "delta_s": 0.288,
+          "index": 3,
+          "other_onset_s": 2.096,
+          "ref_onset_s": 1.808
+        }
+      ],
+      "method": "onset_pair_median",
+      "other_onsets_s": [
+        0.28,
+        0.888,
+        1.48,
+        2.096
+      ],
+      "ref_onsets_s": [
+        0.008,
+        0.608,
+        1.208,
+        1.808
+      ],
+      "sr_other": 32000,
+      "sr_ref": 32000
+    },
+    "xcorr": {
+      "correlation": 0.2,
+      "drift_beats": 0.4667,
+      "drift_s": 0.28,
+      "lag_frames": 35,
+      "method": "envelope_xcorr"
+    }
+  },
+  "policy_decisions": {
+    "continuous_voice_tolerance_s": 0.05,
+    "insufficient_evidence_handling": "若某已开始段落缺实到声片/哈希/起振证据，立即把该段标 evidence_unverified 并隔离，不声称入口或齐奏、不报告开演；已混出的音频只作诊断，不进交付清单；再次排练只使用哈希核验通过的恢复借包、签准谱件/许可、登记备琴声片与本次实测时差图，名录-only 条目永远不得作为音源。",
+    "rerehearsal_materials": [
+      "delivery/loans/scoped_route_a 与 ordinary_route_a（SHA-256 清单）",
+      "delivery/scores/JIA-SHORT-01.json 等谱件及 licenses/ 签准记录",
+      "delivery/sources/prepared_glock（APPROVE-PREP-20261205-01）",
+      "delivery/calib/calibration_report.json 的实测时差与过渡拍计划"
+    ],
+    "tolerance_rationale": "50ms≈1/12拍@100BPM，严于打击钟琴常用80–100ms融合窗；实测源差约276ms（0.46拍，接近半拍）为容差5倍以上，不修正不可能让连续声部真正齐。"
+  },
+  "session_id": "CALIB-20261205-1900",
+  "shared_with": "乙 YI-DUAL-PIANO-01 双琴演练",
+  "sync_decision": {
+    "acceptable_without_correction": false,
+    "correction_s": -0.272,
+    "policy": "连续声部可接受时差 ±50ms；实测源差 +272ms（+0.45 拍）远超容差，必须在许可过渡拍按实测值对齐修正",
+    "raw_drift_beats": 0.4533,
+    "raw_drift_s": 0.272,
+    "residual_limit_s": 0.02,
+    "tol_s": 0.05
+  }
+}

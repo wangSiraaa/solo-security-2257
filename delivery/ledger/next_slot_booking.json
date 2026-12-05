@@ -1,0 +1,13 @@
+{
+  "booking_id": "NEXT-BING-ORIG-ONLY-01",
+  "preferred_local": "2026-12-06T10:00:00+08:00/10:30+08:00",
+  "reason": "原调限定且无获准过渡点的短谱当前凑不出合规齐声部（缺 E5=76 等未到件 + 近半拍源差无许可修正点）",
+  "requested_at": "2026-12-05T18:05:35+00:00",
+  "requirements_for_next": [
+    "补齐 76(E5) 等未到原调音的授权声片或更换获准谱面",
+    "在唯一校时场重新测定声源时差并留痕",
+    "若仍需跨源衔接，须取得明确获准过渡拍与对齐许可"
+  ],
+  "score_id": "BING-ORIG-ONLY-01",
+  "status": "booked_pending_confirmation"
+}

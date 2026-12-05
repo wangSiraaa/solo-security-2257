@@ -1,0 +1,25 @@
+{
+  "allowed_transition_beats": [
+    8.0
+  ],
+  "approved_transpose_semitones": -2,
+  "conditions": [
+    "移调只在 beat 8 许可衔接点切入",
+    "不得使用授权范围外的借包原采样"
+  ],
+  "doc_type": "composer_permission",
+  "ensemble_use_allowed": true,
+  "granted_uses": [
+    "practice_render",
+    "ensemble_rehearsal",
+    "whole_section_transposition"
+  ],
+  "license_id": "LIC-COMPOSER-JIA-TRANS-01",
+  "party": "甲的短谱作曲方（著作权人）",
+  "received_at": "2026-12-05T18:05:32+00:00",
+  "score_id": "JIA-SHORT-01",
+  "section_scope": "仅人声退场后的器乐段 B（beat>=8）；首段 A 维持原调",
+  "signature_sha256": "beac0ccb5ad58fec2a67f14acdffb85afdbe0b2d8bb182f18a5e6c41ddbe02fd",
+  "signed_by": "作曲方（离线哈希封签）",
+  "whole_section_transposition_allowed": true
+}

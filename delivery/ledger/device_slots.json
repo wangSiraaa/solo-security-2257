@@ -1,0 +1,230 @@
+{
+  "all_operations": [
+    {
+      "actor": "材料员",
+      "measured_seconds": 1.6884,
+      "operation": "ensure_factory_and_build_loan_packages",
+      "phase": "materials",
+      "resource": "cpu:python3-stdlib",
+      "slot_id": "SLOT-LOAN-20261205-1700",
+      "ts": "2026-12-05T18:05:33+00:00"
+    },
+    {
+      "actor": "材料员",
+      "measured_seconds": 0.008,
+      "operation": "dispatch_keys_60_64_67_and_retrieve",
+      "phase": "materials",
+      "resource": "cpu:python3-stdlib",
+      "slot_id": "SLOT-LOAN-20261205-1700",
+      "ts": "2026-12-05T18:05:33+00:00"
+    },
+    {
+      "actor": "校准名录",
+      "measured_seconds": 0.0506,
+      "operation": "calibrate_catalog_against_arrivals",
+      "phase": "materials",
+      "resource": "cpu:python3-stdlib",
+      "slot_id": "SLOT-LOAN-20261205-1700",
+      "ts": "2026-12-05T18:05:33+00:00"
+    },
+    {
+      "actor": "场地管理",
+      "measured_seconds": 0.3486,
+      "operation": "build_prepared_instrument_and_venue_keyboard",
+      "phase": "materials",
+      "resource": "cpu:python3-stdlib",
+      "slot_id": "SLOT-LOAN-20261205-1700",
+      "ts": "2026-12-05T18:05:34+00:00"
+    },
+    {
+      "actor": "练习班",
+      "measured_seconds": 0.1372,
+      "operation": "render_and_audit_ordinary_class",
+      "phase": "ordinary_class",
+      "resource": "cpu:python3-stdlib",
+      "slot_id": "SLOT-CLASS-20261205-1830",
+      "ts": "2026-12-05T18:05:34+00:00"
+    },
+    {
+      "actor": "合奏台",
+      "measured_seconds": 0.2564,
+      "operation": "drill_render_missing_voice_and_restore_verify",
+      "phase": "drill",
+      "resource": "cpu:python3-stdlib",
+      "slot_id": "SLOT-CLASS-20261205-1830",
+      "ts": "2026-12-05T18:05:34+00:00"
+    },
+    {
+      "actor": "合奏台校时员",
+      "measured_seconds": 0.1262,
+      "operation": "render_calibration_probes_and_measure_offset",
+      "phase": "calibration",
+      "resource": "cpu:python3-stdlib",
+      "slot_id": "SLOT-CALIB-20261205-1900",
+      "ts": "2026-12-05T18:05:34+00:00"
+    },
+    {
+      "actor": "乙",
+      "measured_seconds": 0.0912,
+      "operation": "render_and_audit_yi_dual_piano",
+      "phase": "yi_dual_piano",
+      "resource": "cpu:python3-stdlib",
+      "slot_id": "SLOT-CALIB-20261205-1900",
+      "ts": "2026-12-05T18:05:34+00:00"
+    },
+    {
+      "actor": "合奏台练习制作",
+      "measured_seconds": 0.1437,
+      "operation": "render_jia_original_prepared_unaligned_diagnostic",
+      "phase": "jia",
+      "resource": "cpu:python3-stdlib",
+      "slot_id": "SLOT-CALIB-20261205-1900",
+      "ts": "2026-12-05T18:05:35+00:00"
+    },
+    {
+      "actor": "合奏台练习制作",
+      "measured_seconds": 0.142,
+      "operation": "render_jia_transposed_primary",
+      "phase": "jia",
+      "resource": "cpu:python3-stdlib",
+      "slot_id": "SLOT-CALIB-20261205-1900",
+      "ts": "2026-12-05T18:05:35+00:00"
+    },
+    {
+      "actor": "合奏台练习制作",
+      "measured_seconds": 0.1416,
+      "operation": "render_jia_original_prepared_aligned",
+      "phase": "jia",
+      "resource": "cpu:python3-stdlib",
+      "slot_id": "SLOT-CALIB-20261205-1900",
+      "ts": "2026-12-05T18:05:35+00:00"
+    },
+    {
+      "actor": "合奏台入口核验",
+      "measured_seconds": 0.0,
+      "operation": "assess_bing_original_only_assembly",
+      "phase": "bing_entrance",
+      "resource": "cpu:python3-stdlib",
+      "slot_id": "SLOT-MAIN-20261205-2000",
+      "ts": "2026-12-05T18:05:35+00:00"
+    }
+  ],
+  "note": "device_seconds_measured 为流水线真实 perf_counter 耗时汇总；正式演出档 show_device_seconds 恒为 0（未开演）。",
+  "slot_duration_minutes": 30,
+  "slots": [
+    {
+      "activities": [
+        {
+          "actor": "材料员",
+          "measured_seconds": 1.6884,
+          "operation": "ensure_factory_and_build_loan_packages",
+          "resource": "cpu:python3-stdlib"
+        },
+        {
+          "actor": "材料员",
+          "measured_seconds": 0.008,
+          "operation": "dispatch_keys_60_64_67_and_retrieve",
+          "resource": "cpu:python3-stdlib"
+        },
+        {
+          "actor": "校准名录",
+          "measured_seconds": 0.0506,
+          "operation": "calibrate_catalog_against_arrivals",
+          "resource": "cpu:python3-stdlib"
+        },
+        {
+          "actor": "场地管理",
+          "measured_seconds": 0.3486,
+          "operation": "build_prepared_instrument_and_venue_keyboard",
+          "resource": "cpu:python3-stdlib"
+        }
+      ],
+      "device_seconds_measured": 2.0956,
+      "kind": "loan_dispatch_and_catalog_calibration",
+      "locked": true,
+      "owner": "借包发放/名录校准",
+      "scheduled_local": "2026-12-05T17:00+08:00/17:30+08:00",
+      "slot_id": "SLOT-LOAN-20261205-1700"
+    },
+    {
+      "activities": [
+        {
+          "actor": "练习班",
+          "measured_seconds": 0.1372,
+          "operation": "render_and_audit_ordinary_class",
+          "resource": "cpu:python3-stdlib"
+        },
+        {
+          "actor": "合奏台",
+          "measured_seconds": 0.2564,
+          "operation": "drill_render_missing_voice_and_restore_verify",
+          "resource": "cpu:python3-stdlib"
+        }
+      ],
+      "device_seconds_measured": 0.3936,
+      "kind": "ordinary_class",
+      "locked": true,
+      "owner": "练习班",
+      "scheduled_local": "2026-12-05T18:30+08:00/19:00+08:00",
+      "slot_id": "SLOT-CLASS-20261205-1830"
+    },
+    {
+      "activities": [
+        {
+          "actor": "合奏台校时员",
+          "measured_seconds": 0.1262,
+          "operation": "render_calibration_probes_and_measure_offset",
+          "resource": "cpu:python3-stdlib"
+        },
+        {
+          "actor": "乙",
+          "measured_seconds": 0.0912,
+          "operation": "render_and_audit_yi_dual_piano",
+          "resource": "cpu:python3-stdlib"
+        },
+        {
+          "actor": "合奏台练习制作",
+          "measured_seconds": 0.1437,
+          "operation": "render_jia_original_prepared_unaligned_diagnostic",
+          "resource": "cpu:python3-stdlib"
+        },
+        {
+          "actor": "合奏台练习制作",
+          "measured_seconds": 0.142,
+          "operation": "render_jia_transposed_primary",
+          "resource": "cpu:python3-stdlib"
+        },
+        {
+          "actor": "合奏台练习制作",
+          "measured_seconds": 0.1416,
+          "operation": "render_jia_original_prepared_aligned",
+          "resource": "cpu:python3-stdlib"
+        }
+      ],
+      "calibration_sessions": 1,
+      "device_seconds_measured": 0.6447,
+      "kind": "single_shared_calibration",
+      "locked": true,
+      "owner": "合奏台（同场含乙双琴）",
+      "scheduled_local": "2026-12-05T19:00+08:00/19:30+08:00",
+      "slot_id": "SLOT-CALIB-20261205-1900"
+    },
+    {
+      "activities": [
+        {
+          "actor": "合奏台入口核验",
+          "measured_seconds": 0.0,
+          "operation": "assess_bing_original_only_assembly",
+          "resource": "cpu:python3-stdlib"
+        }
+      ],
+      "device_seconds_measured": 0.0,
+      "kind": "ensemble_performance",
+      "locked": true,
+      "owner": "合奏台",
+      "scheduled_local": "2026-12-05T20:00+08:00/20:30+08:00",
+      "show_device_seconds": 0.0,
+      "slot_id": "SLOT-MAIN-20261205-2000"
+    }
+  ]
+}

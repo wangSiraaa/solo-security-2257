@@ -1,0 +1,27 @@
+{
+  "files": {
+    "60": {
+      "bytes": 115244,
+      "file": "sources/prepared_glock/prepared_glock_60.wav",
+      "sha256": "0502cf6bf7f01bd7921da08081b22442b04e0b39bc27b401145d9852cfdb6719"
+    },
+    "64": {
+      "bytes": 115244,
+      "file": "sources/prepared_glock/prepared_glock_64.wav",
+      "sha256": "8f3522a5327c3cf38776847e59042873042ca2a8197c036cf75530c1e965a099"
+    },
+    "67": {
+      "bytes": 115244,
+      "file": "sources/prepared_glock/prepared_glock_67.wav",
+      "sha256": "59401b750bef51a36c20f8f153f1bd0d61ef6fb9c2866305e57fa57d5874971c"
+    }
+  },
+  "instrument_id": "PREP-GLOCK-01",
+  "keys_midi": [
+    60,
+    64,
+    67
+  ],
+  "name_zh": "获准备琴",
+  "sr": 32000
+}

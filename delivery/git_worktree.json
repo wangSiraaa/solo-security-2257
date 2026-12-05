@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "repo_root": "/workspace",
+  "start_branch": "7fd92679c79e8d76de8c14c916066d84d03bb161",
+  "start_tag": "688fd1e082d40e5813cb44ac553a8a7574ac2579",
+  "start_tag_commit": "7fd92679c79e8d76de8c14c916066d84d03bb161",
+  "worktrees": [
+    {
+      "branch": "refs/heads/ensemble-stage",
+      "head": "7fd92679c79e8d76de8c14c916066d84d03bb161",
+      "path": "/workspace"
+    },
+    {
+      "branch": "refs/heads/release/start-2257",
+      "head": "7fd92679c79e8d76de8c14c916066d84d03bb161",
+      "path": "/workspace/worktrees/start-release"
+    }
+  ]
+}

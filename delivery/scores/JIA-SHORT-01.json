@@ -1,0 +1,191 @@
+{
+  "beats_per_bar": 4,
+  "bpm": 100.0,
+  "duration_beats": 16.0,
+  "id": "JIA-SHORT-01",
+  "kind": "jia_short",
+  "license_id": "LIC-COMPOSER-JIA-TRANS-01",
+  "material_basis": "loan_scope + prepared_glock",
+  "rights": {
+    "section_A": {
+      "all_arrived": true,
+      "beats": [
+        0.0,
+        8.0
+      ],
+      "key_policy": "original",
+      "required_keys": [
+        60,
+        62,
+        64,
+        65
+      ]
+    },
+    "section_B": {
+      "allowed_transition_beats": [
+        8.0
+      ],
+      "approved_whole_transpose_semitones": -2,
+      "beats": [
+        8.0,
+        16.0
+      ],
+      "key_policy": "original_missing_one",
+      "missing_original_midi": 67,
+      "original_keys": [
+        67,
+        64,
+        65,
+        63
+      ],
+      "prepared_fill_midi": 67,
+      "transposed_keys": [
+        65,
+        62,
+        63,
+        61
+      ]
+    }
+  },
+  "title_zh": "甲的短谱（首段原调；人声后器乐段缺 G4）",
+  "voices": [
+    {
+      "events": [
+        {
+          "beat": 0.0,
+          "dur_beats": 1.0,
+          "midi": 60,
+          "velocity": 96
+        },
+        {
+          "beat": 1.0,
+          "dur_beats": 1.0,
+          "midi": 64,
+          "velocity": 96
+        },
+        {
+          "beat": 2.0,
+          "dur_beats": 1.0,
+          "midi": 65,
+          "velocity": 96
+        },
+        {
+          "beat": 3.0,
+          "dur_beats": 1.0,
+          "midi": 64,
+          "velocity": 96
+        },
+        {
+          "beat": 4.0,
+          "dur_beats": 2.0,
+          "midi": 62,
+          "velocity": 96
+        },
+        {
+          "beat": 6.0,
+          "dur_beats": 1.0,
+          "midi": 64,
+          "velocity": 96
+        },
+        {
+          "beat": 7.0,
+          "dur_beats": 1.0,
+          "midi": 65,
+          "velocity": 96
+        }
+      ],
+      "gain": 0.42,
+      "id": "VOCAL_GUIDE",
+      "kind": "vocal_guide_synth",
+      "layer": 2,
+      "name_zh": "声乐员跟唱指导音（合成指南，非真人录音）",
+      "section": "A",
+      "source": "loan_scope"
+    },
+    {
+      "events": [
+        {
+          "beat": 0.0,
+          "dur_beats": 1.0,
+          "midi": 60,
+          "velocity": 96
+        },
+        {
+          "beat": 2.0,
+          "dur_beats": 1.0,
+          "midi": 65,
+          "velocity": 96
+        },
+        {
+          "beat": 4.0,
+          "dur_beats": 2.0,
+          "midi": 62,
+          "velocity": 96
+        },
+        {
+          "beat": 6.0,
+          "dur_beats": 1.0,
+          "midi": 64,
+          "velocity": 96
+        }
+      ],
+      "gain": 0.5,
+      "id": "GLOCK_CALL",
+      "kind": "loan_glock",
+      "layer": 2,
+      "name_zh": "钟琴首段原调调用声",
+      "section": "A",
+      "source": "loan_scope"
+    },
+    {
+      "events": [
+        {
+          "beat": 8.0,
+          "dur_beats": 2.0,
+          "midi": 67,
+          "missing_original": true,
+          "prepared_source": "prepared_glock",
+          "transition_entry": true,
+          "velocity": 96
+        },
+        {
+          "beat": 10.0,
+          "dur_beats": 1.0,
+          "midi": 64,
+          "velocity": 96
+        },
+        {
+          "beat": 11.0,
+          "dur_beats": 1.0,
+          "midi": 65,
+          "velocity": 96
+        },
+        {
+          "beat": 12.0,
+          "dur_beats": 1.0,
+          "midi": 64,
+          "velocity": 96
+        },
+        {
+          "beat": 13.0,
+          "dur_beats": 1.0,
+          "midi": 63,
+          "velocity": 96
+        },
+        {
+          "beat": 14.0,
+          "dur_beats": 2.0,
+          "midi": 65,
+          "velocity": 96
+        }
+      ],
+      "gain": 0.55,
+      "id": "GLOCK_INSTR_B",
+      "kind": "loan_glock",
+      "layer": 2,
+      "name_zh": "人声退场后的器乐段（缺原调 G4）",
+      "section": "B",
+      "source": "loan_scope"
+    }
+  ]
+}

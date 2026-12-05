@@ -1,0 +1,24 @@
+{
+  "history": [
+    {
+      "actor": "合奏台值班",
+      "at": "2026-12-05T18:05:34+00:00",
+      "from": "locked",
+      "reason": "场次开始：普通课谱件/许可齐备，普通音域包三声部到件齐",
+      "to": "admission_open"
+    },
+    {
+      "actor": "合奏台值班",
+      "at": "2026-12-05T18:05:34+00:00",
+      "from": "admission_open",
+      "reason": "故障演练确认名录-到件校验有效并已恢复声音；按规程停止当晚场地准入，正式演出不开演（后续甲/乙/丙均为离线练习/校时材料处理）",
+      "show_started": false,
+      "to": "admission_stopped"
+    }
+  ],
+  "show_reported_started": false,
+  "show_started": false,
+  "slot_id": "SLOT-MAIN-20261205-2000",
+  "status": "admission_stopped",
+  "venue_admission_open": false
+}

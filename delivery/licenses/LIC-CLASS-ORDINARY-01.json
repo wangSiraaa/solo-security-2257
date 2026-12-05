@@ -1,0 +1,16 @@
+{
+  "approved": true,
+  "basis_package": "loan_ordinary（完整普通音域照旧交付）",
+  "doc_type": "class_approval",
+  "granted_uses": [
+    "ordinary_class",
+    "practice_render"
+  ],
+  "license_id": "LIC-CLASS-ORDINARY-01",
+  "party": "练习班教务 + 合奏台值班",
+  "received_at": "2026-12-05T18:05:32+00:00",
+  "score_id": "ORD-CLASS-01",
+  "signature_sha256": "1cd55acf9dcb002d1a88de524516bacb143b40df6c516c2a9dc7a99e1a490fdb",
+  "signed_by": "练习班教务（离线哈希封签）",
+  "voices_complete_required": true
+}

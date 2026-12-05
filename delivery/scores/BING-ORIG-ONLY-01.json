@@ -1,0 +1,99 @@
+{
+  "beats_per_bar": 4,
+  "bpm": 100.0,
+  "duration_beats": 8.0,
+  "id": "BING-ORIG-ONLY-01",
+  "kind": "original_only_short",
+  "license_id": "LIC-COMPOSER-BING-ORIG-01",
+  "material_basis": "loan_scope + venue_piano",
+  "rights": {
+    "allowed_transition_beats": [],
+    "ensemble_use_as_written": true,
+    "key_policy": "original_only",
+    "time_align_allowed": false,
+    "transpose_allowed": false
+  },
+  "title_zh": "丙的短谱（只准原调·无获准过渡点）",
+  "voices": [
+    {
+      "events": [
+        {
+          "beat": 0.0,
+          "dur_beats": 1.0,
+          "midi": 60,
+          "velocity": 96
+        },
+        {
+          "beat": 1.0,
+          "dur_beats": 1.0,
+          "midi": 64,
+          "velocity": 96
+        },
+        {
+          "beat": 2.0,
+          "dur_beats": 1.0,
+          "midi": 65,
+          "velocity": 96
+        },
+        {
+          "beat": 4.0,
+          "dur_beats": 1.0,
+          "midi": 64,
+          "velocity": 96
+        },
+        {
+          "beat": 6.0,
+          "dur_beats": 1.0,
+          "midi": 65,
+          "velocity": 96
+        }
+      ],
+      "gain": 0.5,
+      "id": "BING_GLOCK",
+      "kind": "loan_glock",
+      "layer": 2,
+      "name_zh": "丙·钟琴声部",
+      "source": "loan_scope"
+    },
+    {
+      "events": [
+        {
+          "beat": 0.0,
+          "dur_beats": 1.0,
+          "midi": 72,
+          "velocity": 88
+        },
+        {
+          "beat": 1.0,
+          "dur_beats": 1.0,
+          "midi": 67,
+          "velocity": 88
+        },
+        {
+          "beat": 2.0,
+          "dur_beats": 1.0,
+          "midi": 64,
+          "velocity": 88
+        },
+        {
+          "beat": 4.0,
+          "dur_beats": 1.0,
+          "midi": 76,
+          "required_but_unadmitted": true,
+          "velocity": 88
+        },
+        {
+          "beat": 6.0,
+          "dur_beats": 1.0,
+          "midi": 72,
+          "velocity": 88
+        }
+      ],
+      "gain": 0.5,
+      "id": "BING_PIANO",
+      "kind": "venue_piano",
+      "name_zh": "丙·场地钢琴声部（含未到件 E5=76）",
+      "source": "venue_piano"
+    }
+  ]
+}

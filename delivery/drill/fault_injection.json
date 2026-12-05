@@ -1,0 +1,19 @@
+{
+  "change": "arrival_registry: arrived_verified -> catalog_only",
+  "fault_item_id": "ARR-loan_ordinary-64-L2",
+  "injected_at": "2026-12-05T18:05:34+00:00",
+  "scope": "仅这一份到件；其余到件与原产物不动",
+  "target_events": [
+    {
+      "beat": 1.0,
+      "midi": 64,
+      "voice": "V_MID"
+    },
+    {
+      "beat": 4.0,
+      "midi": 64,
+      "voice": "V_MID"
+    }
+  ],
+  "target_voice": "V_MID（中声声部）"
+}

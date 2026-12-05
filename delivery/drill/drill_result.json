@@ -1,0 +1,86 @@
+{
+  "change": "arrival_registry: arrived_verified -> catalog_only",
+  "drill_assembly_complete": false,
+  "drill_audit": {
+    "inaudible_cue_ids": [
+      "V_MID#0",
+      "V_MID#1"
+    ],
+    "n_audible": 10,
+    "n_cues": 12
+  },
+  "fault_item_id": "ARR-loan_ordinary-64-L2",
+  "injected_at": "2026-12-05T18:05:34+00:00",
+  "missing_cues": [
+    {
+      "beat": 1.0,
+      "cue_id": "V_MID#0",
+      "cue_index": 5,
+      "dur_beats": 1.0,
+      "event_index": 0,
+      "extra_tag": "",
+      "item_id": "ARR-loan_ordinary-64-L2",
+      "layer": 2,
+      "midi_delivered": 64,
+      "note_name": "E4",
+      "reason": "到件缺失 ARR-loan_ordinary-64-L2: 故障注入：名录在册但该段未实际到件",
+      "section": "",
+      "source": "loan_ordinary",
+      "source_clock_offset_s": 0.0,
+      "start_grid_s": 0.6,
+      "start_s_placement": 0.6,
+      "transition_entry": false,
+      "velocity": 96,
+      "voice_id": "V_MID",
+      "voice_name_zh": "中声声部（和弦三音；故障抽件声）"
+    },
+    {
+      "beat": 4.0,
+      "cue_id": "V_MID#1",
+      "cue_index": 6,
+      "dur_beats": 4.0,
+      "event_index": 1,
+      "extra_tag": "",
+      "item_id": "ARR-loan_ordinary-64-L2",
+      "layer": 2,
+      "midi_delivered": 64,
+      "note_name": "E4",
+      "reason": "到件缺失 ARR-loan_ordinary-64-L2: 故障注入：名录在册但该段未实际到件",
+      "section": "",
+      "source": "loan_ordinary",
+      "source_clock_offset_s": 0.0,
+      "start_grid_s": 2.4,
+      "start_s_placement": 2.4,
+      "transition_entry": false,
+      "velocity": 96,
+      "voice_id": "V_MID",
+      "voice_name_zh": "中声声部（和弦三音；故障抽件声）"
+    }
+  ],
+  "missing_voices_detected": [
+    "V_MID"
+  ],
+  "restore": {
+    "fault_item_hash_reverified": "37f7b964d95a3bf645dafc2244c39345e40a71862eae8f5f9d0d2c5f055b490a",
+    "ordinary_wav_sha256": "8df1fa29eec2be67bc4089720f1020ea7f5b4ae2852442c99b7edf3bfcf10f79",
+    "restored_assembly_complete": true,
+    "restored_at": "2026-12-05T18:05:34+00:00",
+    "restored_byte_identical_to_original": true,
+    "restored_cues_audible": "12/12",
+    "restored_wav_sha256": "8df1fa29eec2be67bc4089720f1020ea7f5b4ae2852442c99b7edf3bfcf10f79"
+  },
+  "scope": "仅这一份到件；其余到件与原产物不动",
+  "target_events": [
+    {
+      "beat": 1.0,
+      "midi": 64,
+      "voice": "V_MID"
+    },
+    {
+      "beat": 4.0,
+      "midi": 64,
+      "voice": "V_MID"
+    }
+  ],
+  "target_voice": "V_MID（中声声部）"
+}

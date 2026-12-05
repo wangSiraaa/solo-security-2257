@@ -1,0 +1,86 @@
+{
+  "arrived_keys": [
+    60,
+    64
+  ],
+  "authorized_range": [
+    60,
+    65
+  ],
+  "chord_fully_deliverable_under_scope": false,
+  "conclusion": "60(C4)、64(E4) 真正到件并哈希可验；67(G4) 超出 60..65 授权域，未到件。C 大三和弦在限域包内凑不齐，但完整普通音域包照旧交付且含 67。",
+  "dispatch_id": "DISPATCH-60-64-67-20261205",
+  "not_arrived_keys": [
+    67
+  ],
+  "ordinary_package_still_delivers_chord": true,
+  "requested_chord": {
+    "name": "Cmaj",
+    "tone_names": [
+      "C4",
+      "E4",
+      "G4"
+    ],
+    "tones": [
+      60,
+      64,
+      67
+    ]
+  },
+  "requested_keys": [
+    60,
+    64,
+    67
+  ],
+  "rows": [
+    {
+      "actually_arrived": true,
+      "arrival_status": "arrived_verified",
+      "audible_energy_ok": true,
+      "expected_artifact_rel": "samples/60/2.wav",
+      "factory_released_notes": true,
+      "frames": 51200,
+      "in_authorized_range_60_65": true,
+      "license_covers_note": true,
+      "note_name": "C4",
+      "path": "loans/scoped_route_a/samples/60/2.wav",
+      "requested_at": "2026-12-05T18:05:33+00:00",
+      "requested_midi": 60,
+      "rms": 0.037377,
+      "sha256": "805b7f0479c6fda86b8f16a6ec92ec1049e1f096a9329efd7ce5710b4a824fde",
+      "sr": 32000
+    },
+    {
+      "actually_arrived": true,
+      "arrival_status": "arrived_verified",
+      "audible_energy_ok": true,
+      "expected_artifact_rel": "samples/64/2.wav",
+      "factory_released_notes": true,
+      "frames": 51200,
+      "in_authorized_range_60_65": true,
+      "license_covers_note": true,
+      "note_name": "E4",
+      "path": "loans/scoped_route_a/samples/64/2.wav",
+      "requested_at": "2026-12-05T18:05:33+00:00",
+      "requested_midi": 64,
+      "rms": 0.034216,
+      "sha256": "37f7b964d95a3bf645dafc2244c39345e40a71862eae8f5f9d0d2c5f055b490a",
+      "sr": 32000
+    },
+    {
+      "actually_arrived": false,
+      "arrival_status": "denied_out_of_scope",
+      "expected_artifact_rel": "samples/67/2.wav",
+      "factory_released_notes": true,
+      "in_authorized_range_60_65": false,
+      "license_covers_note": false,
+      "note_name": "G4",
+      "path": null,
+      "reason": "键 67(G4) 在授权音域 60..65 之外，本次限域取回不予到件；名录/和弦名不得当作已到声片",
+      "requested_at": "2026-12-05T18:05:33+00:00",
+      "requested_midi": 67,
+      "sha256": null
+    }
+  ],
+  "sent_at": "2026-12-05T18:05:33+00:00"
+}

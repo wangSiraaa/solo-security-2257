@@ -1,0 +1,14 @@
+{
+  "approved": true,
+  "doc_type": "rehearsal_approval",
+  "granted_uses": [
+    "dual_piano_rehearsal",
+    "shared_calibration"
+  ],
+  "license_id": "LIC-YI-REHEARSAL-01",
+  "party": "乙（双琴演练方）+ 合奏台",
+  "received_at": "2026-12-05T18:05:32+00:00",
+  "score_id": "YI-DUAL-PIANO-01",
+  "shared_calibration_slot": "SLOT-CALIB-20261205-1900",
+  "signature_sha256": "c3e4d73b0b27c391896ea611c682aa086b27ec57f598057289322b9a424e41d6"
+}

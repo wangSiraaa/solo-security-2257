@@ -1,0 +1,20 @@
+{
+  "approval_id": "APPROVE-PREP-20261205-01",
+  "approved_at": "2026-12-05T18:05:32+00:00",
+  "approved_by": "合奏台场地管理",
+  "authorized_use": [
+    "JIA-SHORT-01:section_B:beat8:fill_original_67"
+  ],
+  "doc_type": "prepared_instrument_approval",
+  "instrument_id": "PREP-GLOCK-01",
+  "is_borrowed_loan_item": false,
+  "keys_midi": [
+    60,
+    64,
+    67
+  ],
+  "material_dir": "sources/prepared_glock",
+  "name_zh": "获准备琴（场地备用钟琴）",
+  "note": "场地自有获批准备用琴；其 67(G4) 声片用于甲路径 O 维持原调补缺音。",
+  "seal_sha256": "d7520851603b171bb772ac51b4d47a9ffaadd75cb0a829fa8d8a7317f2a3f910"
+}

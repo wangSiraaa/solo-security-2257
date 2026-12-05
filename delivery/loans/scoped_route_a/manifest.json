@@ -1,0 +1,431 @@
+{
+  "chords": {
+    "selectable": []
+  },
+  "hashes": {
+    "samples/60/0.wav": "b440d176bd753c81a854490452df39d2d2af73ca41bbcfb89fd8c2429bc59ccb",
+    "samples/60/1.wav": "29ae0283eaa846c29ac554d836c70af579f0c9524f3633f12509fd77ddaa68b9",
+    "samples/60/2.wav": "805b7f0479c6fda86b8f16a6ec92ec1049e1f096a9329efd7ce5710b4a824fde",
+    "samples/60/3.wav": "ffdbc1acc09f7572c7ff6d9f5d52228e37ae3d2e0064061270195a268bd272b3",
+    "samples/60/bridge_0_1.wav": "77db5e2daacd1ad8cae81ec0aa5ad66947d866b5cf4b49116b7b9236c997d047",
+    "samples/60/bridge_1_2.wav": "b37f84294a1328475e460c6163dccad1fd6a37c668e67700474c2bf4752f066e",
+    "samples/60/bridge_2_3.wav": "2c43af6b80f631946dee720994e92dd444bea196394868cf8530133bfcd914a5",
+    "samples/61/0.wav": "3e8f82803afe4a8951851d65cb14678d18acfbdeddd38d1c9151b5654561ab5e",
+    "samples/61/1.wav": "395d2413fa472a62e9cb12a0884244582aac0ed1a2bebe90275cd1dbaa98e94c",
+    "samples/61/2.wav": "ad861c75d0a570bbb120ee9c2833de78f61bc76650e6d9bb5d270d9519edccbc",
+    "samples/61/3.wav": "f375b0a9effcef8330892882d66fde828973e0378d9675ffc23c84b9ae13dabd",
+    "samples/61/bridge_0_1.wav": "3dd61a35c60e7019c5f5631e5885c0474e3175f36e5abcd15e78e4c2e2c324ac",
+    "samples/61/bridge_1_2.wav": "cc9f1ef61a1770f3aa80b851a6e58548c1660a4fdb02eeae7fc7115519f55c4d",
+    "samples/61/bridge_2_3.wav": "33c3d26cfb684d9025c80b2a2adcd9f01ae6e149d2160b6f0a331a9391d877e6",
+    "samples/62/0.wav": "9cfaa0d10b2ab9018dd2822d7aa0363b09a0cb84181bb75376510f091a88bfc5",
+    "samples/62/1.wav": "99adb76325498279dd76a1b6dd754b90042f99d8bf1276c10321bcc661c92e82",
+    "samples/62/2.wav": "52d26ddf0fdb7eac5894b08351396aab8dff9416ff7e9347e3478e8a4306501c",
+    "samples/62/3.wav": "59082a8ad58e3c25a3b03c6bb50065bfb5c27f9297ea66e5b4d58aded619f4a2",
+    "samples/62/bridge_0_1.wav": "1a956010900c0fac89353c6e65a718b8969ec327753427bbd68e1cb18d063329",
+    "samples/62/bridge_1_2.wav": "3558cb81daf50ee799ec8a74254845b8c90b310b87ad594ef2af171c633668e1",
+    "samples/62/bridge_2_3.wav": "ff6b32b8b5aafc74aff68acad1d35127c4e1ceea425d1ca5c06ff47ecf6e982c",
+    "samples/63/0.wav": "4c918a91d1763c4067a040bc6d1f06d4b04c94ad51346716d0f672131f170fcf",
+    "samples/63/1.wav": "abb3f1448fbe22c05338028fb5d965216108f796bce878201b8abe1c83d60f18",
+    "samples/63/2.wav": "273ba379634a483113353c22f662ea2355d9e0b3cfefc37d46a76da5fb89b12d",
+    "samples/63/3.wav": "a6511f0a881ed6105ea03a41edc6688ed2e31d97497b1802a971d18510b9c5d7",
+    "samples/63/bridge_0_1.wav": "7fc137cd9dd2aa1958e694529c1be919f328cc0e9e83aaca6b48c602fce4ae07",
+    "samples/63/bridge_1_2.wav": "52eea69652d11479845617f20955d293c083cfd17e3b56bb6c104481b417f10d",
+    "samples/63/bridge_2_3.wav": "0e7d8d9f72d5e123eb1a2e0a86b7e33a6446c75d7b3cc8609a2eefd832e97e1b",
+    "samples/64/0.wav": "2f32250d8ad82a2c85cec690e0c99b1d218639bbfe4a0d03bc060ed72f302c3e",
+    "samples/64/1.wav": "4ee3cd9f3e39ba7f76cf957e671f69f4dee93e696be5d5b29f4dec274f13655b",
+    "samples/64/2.wav": "37f7b964d95a3bf645dafc2244c39345e40a71862eae8f5f9d0d2c5f055b490a",
+    "samples/64/3.wav": "5a1c7218cb66c757c95c0365f2202f0bb5d79ff8f4084e25371427890e60ecb6",
+    "samples/64/bridge_0_1.wav": "869778adceb6687df2437d69d33ce01b5765f7a894b5b3c7d4959a78ea2de955",
+    "samples/64/bridge_1_2.wav": "af267ce35424e5f3f3d16bfaa5f434a46947ca751fcb0ebeb090a1131bf3e18c",
+    "samples/64/bridge_2_3.wav": "08c6f30131a2580975a194a7d177a5746d283e2c27c6bb49705fb24243d4c828",
+    "samples/65/0.wav": "49354ec237dc5bcaf66d42af9090e75b2de79b69bc636bf7b95a83b25bddd9e8",
+    "samples/65/1.wav": "b1956172ad3bc3dd78112eff550576bf346b3fb735956b345608d0ca85220dcd",
+    "samples/65/2.wav": "8d89c19a45b217af79313ee733ed786f2fcf0d79246bbed859e9486775715f9d",
+    "samples/65/3.wav": "e05e279df5aca7a4c3261109e19b9b3ea5a8152d40a8bfe465e3213984d7a183",
+    "samples/65/bridge_0_1.wav": "6d14f5c32b9765a324bbe87730543829f1e1d5461a6996831c3a401b1887e296",
+    "samples/65/bridge_1_2.wav": "31554f45d12e01651e9a8e263c040dcba8a6f2d08eeee6496d955fddf5e843db",
+    "samples/65/bridge_2_3.wav": "ff5096b53896a93c1162f07b97aa0428e92ec5f3c9f1ebe1dd7a40a35c12b143"
+  },
+  "license": {
+    "contract_range": [
+      60,
+      65
+    ],
+    "max_cents_shift": 50.0,
+    "name": "ensemble_scoped_60_65",
+    "notes": {
+      "60": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "61": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "62": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "63": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "64": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "65": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "original_samples": [],
+    "tails": []
+  },
+  "notes": {
+    "60": {
+      "bridges": [
+        {
+          "at_velocity": 48,
+          "between": [
+            0,
+            1
+          ],
+          "file": "samples/60/bridge_0_1.wav"
+        },
+        {
+          "at_velocity": 80,
+          "between": [
+            1,
+            2
+          ],
+          "file": "samples/60/bridge_1_2.wav"
+        },
+        {
+          "at_velocity": 111,
+          "between": [
+            2,
+            3
+          ],
+          "file": "samples/60/bridge_2_3.wav"
+        }
+      ],
+      "layers": {
+        "0": {
+          "file": "samples/60/0.wav",
+          "velocity_hi": 42,
+          "velocity_lo": 1
+        },
+        "1": {
+          "file": "samples/60/1.wav",
+          "velocity_hi": 74,
+          "velocity_lo": 34
+        },
+        "2": {
+          "file": "samples/60/2.wav",
+          "velocity_hi": 106,
+          "velocity_lo": 66
+        },
+        "3": {
+          "file": "samples/60/3.wav",
+          "velocity_hi": 127,
+          "velocity_lo": 98
+        }
+      },
+      "name": "C4",
+      "rearrange": {
+        "release_tail_included": false,
+        "retune_by_cents_supported": true
+      }
+    },
+    "61": {
+      "bridges": [
+        {
+          "at_velocity": 48,
+          "between": [
+            0,
+            1
+          ],
+          "file": "samples/61/bridge_0_1.wav"
+        },
+        {
+          "at_velocity": 80,
+          "between": [
+            1,
+            2
+          ],
+          "file": "samples/61/bridge_1_2.wav"
+        },
+        {
+          "at_velocity": 111,
+          "between": [
+            2,
+            3
+          ],
+          "file": "samples/61/bridge_2_3.wav"
+        }
+      ],
+      "layers": {
+        "0": {
+          "file": "samples/61/0.wav",
+          "velocity_hi": 42,
+          "velocity_lo": 1
+        },
+        "1": {
+          "file": "samples/61/1.wav",
+          "velocity_hi": 74,
+          "velocity_lo": 34
+        },
+        "2": {
+          "file": "samples/61/2.wav",
+          "velocity_hi": 106,
+          "velocity_lo": 66
+        },
+        "3": {
+          "file": "samples/61/3.wav",
+          "velocity_hi": 127,
+          "velocity_lo": 98
+        }
+      },
+      "name": "C#4",
+      "rearrange": {
+        "release_tail_included": false,
+        "retune_by_cents_supported": true
+      }
+    },
+    "62": {
+      "bridges": [
+        {
+          "at_velocity": 48,
+          "between": [
+            0,
+            1
+          ],
+          "file": "samples/62/bridge_0_1.wav"
+        },
+        {
+          "at_velocity": 80,
+          "between": [
+            1,
+            2
+          ],
+          "file": "samples/62/bridge_1_2.wav"
+        },
+        {
+          "at_velocity": 111,
+          "between": [
+            2,
+            3
+          ],
+          "file": "samples/62/bridge_2_3.wav"
+        }
+      ],
+      "layers": {
+        "0": {
+          "file": "samples/62/0.wav",
+          "velocity_hi": 42,
+          "velocity_lo": 1
+        },
+        "1": {
+          "file": "samples/62/1.wav",
+          "velocity_hi": 74,
+          "velocity_lo": 34
+        },
+        "2": {
+          "file": "samples/62/2.wav",
+          "velocity_hi": 106,
+          "velocity_lo": 66
+        },
+        "3": {
+          "file": "samples/62/3.wav",
+          "velocity_hi": 127,
+          "velocity_lo": 98
+        }
+      },
+      "name": "D4",
+      "rearrange": {
+        "release_tail_included": false,
+        "retune_by_cents_supported": true
+      }
+    },
+    "63": {
+      "bridges": [
+        {
+          "at_velocity": 48,
+          "between": [
+            0,
+            1
+          ],
+          "file": "samples/63/bridge_0_1.wav"
+        },
+        {
+          "at_velocity": 80,
+          "between": [
+            1,
+            2
+          ],
+          "file": "samples/63/bridge_1_2.wav"
+        },
+        {
+          "at_velocity": 111,
+          "between": [
+            2,
+            3
+          ],
+          "file": "samples/63/bridge_2_3.wav"
+        }
+      ],
+      "layers": {
+        "0": {
+          "file": "samples/63/0.wav",
+          "velocity_hi": 42,
+          "velocity_lo": 1
+        },
+        "1": {
+          "file": "samples/63/1.wav",
+          "velocity_hi": 74,
+          "velocity_lo": 34
+        },
+        "2": {
+          "file": "samples/63/2.wav",
+          "velocity_hi": 106,
+          "velocity_lo": 66
+        },
+        "3": {
+          "file": "samples/63/3.wav",
+          "velocity_hi": 127,
+          "velocity_lo": 98
+        }
+      },
+      "name": "D#4",
+      "rearrange": {
+        "release_tail_included": false,
+        "retune_by_cents_supported": true
+      }
+    },
+    "64": {
+      "bridges": [
+        {
+          "at_velocity": 48,
+          "between": [
+            0,
+            1
+          ],
+          "file": "samples/64/bridge_0_1.wav"
+        },
+        {
+          "at_velocity": 80,
+          "between": [
+            1,
+            2
+          ],
+          "file": "samples/64/bridge_1_2.wav"
+        },
+        {
+          "at_velocity": 111,
+          "between": [
+            2,
+            3
+          ],
+          "file": "samples/64/bridge_2_3.wav"
+        }
+      ],
+      "layers": {
+        "0": {
+          "file": "samples/64/0.wav",
+          "velocity_hi": 42,
+          "velocity_lo": 1
+        },
+        "1": {
+          "file": "samples/64/1.wav",
+          "velocity_hi": 74,
+          "velocity_lo": 34
+        },
+        "2": {
+          "file": "samples/64/2.wav",
+          "velocity_hi": 106,
+          "velocity_lo": 66
+        },
+        "3": {
+          "file": "samples/64/3.wav",
+          "velocity_hi": 127,
+          "velocity_lo": 98
+        }
+      },
+      "name": "E4",
+      "rearrange": {
+        "release_tail_included": false,
+        "retune_by_cents_supported": true
+      }
+    },
+    "65": {
+      "bridges": [
+        {
+          "at_velocity": 48,
+          "between": [
+            0,
+            1
+          ],
+          "file": "samples/65/bridge_0_1.wav"
+        },
+        {
+          "at_velocity": 80,
+          "between": [
+            1,
+            2
+          ],
+          "file": "samples/65/bridge_1_2.wav"
+        },
+        {
+          "at_velocity": 111,
+          "between": [
+            2,
+            3
+          ],
+          "file": "samples/65/bridge_2_3.wav"
+        }
+      ],
+      "layers": {
+        "0": {
+          "file": "samples/65/0.wav",
+          "velocity_hi": 42,
+          "velocity_lo": 1
+        },
+        "1": {
+          "file": "samples/65/1.wav",
+          "velocity_hi": 74,
+          "velocity_lo": 34
+        },
+        "2": {
+          "file": "samples/65/2.wav",
+          "velocity_hi": 106,
+          "velocity_lo": 66
+        },
+        "3": {
+          "file": "samples/65/3.wav",
+          "velocity_hi": 127,
+          "velocity_lo": 98
+        }
+      },
+      "name": "F4",
+      "rearrange": {
+        "release_tail_included": false,
+        "retune_by_cents_supported": true
+      }
+    }
+  },
+  "route": "A_public_rearrangeable",
+  "sr": 32000
+}

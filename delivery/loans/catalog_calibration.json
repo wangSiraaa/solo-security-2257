@@ -1,0 +1,300 @@
+{
+  "authorized_scope": {
+    "ordinary_notes": [
+      55,
+      60,
+      62,
+      64,
+      65,
+      67,
+      69,
+      72
+    ],
+    "range_midi": [
+      60,
+      65
+    ]
+  },
+  "calibrated_at": "2026-12-05T18:05:33+00:00",
+  "calibration_rule": "名录条目必须同时满足：在授权许可范围内、工厂放行、磁盘字节存在且 SHA-256 与清单一致，才算‘真正到件’；只有名录/和弦名而无字节者一律标记 catalog_only。",
+  "catalog_vs_reality": {
+    "ordinary_cmaj_complete": true,
+    "scoped_cmaj_named_but_incomplete": true
+  },
+  "dispatch_summary": {
+    "arrived_keys": [
+      60,
+      64
+    ],
+    "chord_fully_deliverable_under_scope": false,
+    "not_arrived_keys": [
+      67
+    ]
+  },
+  "packages": {
+    "ordinary_route_a": {
+      "all_files_present": true,
+      "all_hashes_verified": true,
+      "catalog_items": 56,
+      "dir": "loans/ordinary_route_a",
+      "hash_mismatch_rels": [],
+      "label": "完整普通音域 路线A",
+      "missing_rels": [],
+      "note_count": 8,
+      "route": "A_public_rearrangeable",
+      "selectable_chords": [
+        {
+          "root": 55,
+          "root_name": "G3",
+          "shape": "sus4",
+          "tone_names": [
+            "G3",
+            "C4",
+            "D4"
+          ],
+          "tones": [
+            55,
+            60,
+            62
+          ]
+        },
+        {
+          "root": 60,
+          "root_name": "C4",
+          "shape": "maj",
+          "tone_names": [
+            "C4",
+            "E4",
+            "G4"
+          ],
+          "tones": [
+            60,
+            64,
+            67
+          ]
+        },
+        {
+          "root": 60,
+          "root_name": "C4",
+          "shape": "sus4",
+          "tone_names": [
+            "C4",
+            "F4",
+            "G4"
+          ],
+          "tones": [
+            60,
+            65,
+            67
+          ]
+        },
+        {
+          "root": 62,
+          "root_name": "D4",
+          "shape": "min",
+          "tone_names": [
+            "D4",
+            "F4",
+            "A4"
+          ],
+          "tones": [
+            62,
+            65,
+            69
+          ]
+        },
+        {
+          "root": 62,
+          "root_name": "D4",
+          "shape": "sus4",
+          "tone_names": [
+            "D4",
+            "G4",
+            "A4"
+          ],
+          "tones": [
+            62,
+            67,
+            69
+          ]
+        },
+        {
+          "root": 62,
+          "root_name": "D4",
+          "shape": "min7",
+          "tone_names": [
+            "D4",
+            "F4",
+            "A4",
+            "C5"
+          ],
+          "tones": [
+            62,
+            65,
+            69,
+            72
+          ]
+        },
+        {
+          "root": 65,
+          "root_name": "F4",
+          "shape": "maj",
+          "tone_names": [
+            "F4",
+            "A4",
+            "C5"
+          ],
+          "tones": [
+            65,
+            69,
+            72
+          ]
+        }
+      ]
+    },
+    "ordinary_route_b": {
+      "all_files_present": true,
+      "all_hashes_verified": true,
+      "catalog_items": 40,
+      "dir": "loans/ordinary_route_b",
+      "hash_mismatch_rels": [],
+      "label": "完整普通音域 路线B",
+      "missing_rels": [],
+      "note_count": 8,
+      "route": "B_contract_continuous",
+      "selectable_chords": [
+        {
+          "root": 55,
+          "root_name": "G3",
+          "shape": "sus4",
+          "tone_names": [
+            "G3",
+            "C4",
+            "D4"
+          ],
+          "tones": [
+            55,
+            60,
+            62
+          ]
+        },
+        {
+          "root": 60,
+          "root_name": "C4",
+          "shape": "maj",
+          "tone_names": [
+            "C4",
+            "E4",
+            "G4"
+          ],
+          "tones": [
+            60,
+            64,
+            67
+          ]
+        },
+        {
+          "root": 60,
+          "root_name": "C4",
+          "shape": "sus4",
+          "tone_names": [
+            "C4",
+            "F4",
+            "G4"
+          ],
+          "tones": [
+            60,
+            65,
+            67
+          ]
+        },
+        {
+          "root": 62,
+          "root_name": "D4",
+          "shape": "min",
+          "tone_names": [
+            "D4",
+            "F4",
+            "A4"
+          ],
+          "tones": [
+            62,
+            65,
+            69
+          ]
+        },
+        {
+          "root": 62,
+          "root_name": "D4",
+          "shape": "sus4",
+          "tone_names": [
+            "D4",
+            "G4",
+            "A4"
+          ],
+          "tones": [
+            62,
+            67,
+            69
+          ]
+        },
+        {
+          "root": 62,
+          "root_name": "D4",
+          "shape": "min7",
+          "tone_names": [
+            "D4",
+            "F4",
+            "A4",
+            "C5"
+          ],
+          "tones": [
+            62,
+            65,
+            69,
+            72
+          ]
+        },
+        {
+          "root": 65,
+          "root_name": "F4",
+          "shape": "maj",
+          "tone_names": [
+            "F4",
+            "A4",
+            "C5"
+          ],
+          "tones": [
+            65,
+            69,
+            72
+          ]
+        }
+      ]
+    },
+    "scoped_route_a": {
+      "all_files_present": true,
+      "all_hashes_verified": true,
+      "catalog_items": 42,
+      "dir": "loans/scoped_route_a",
+      "hash_mismatch_rels": [],
+      "label": "限域 60..65 路线A",
+      "missing_rels": [],
+      "note_count": 6,
+      "route": "A_public_rearrangeable",
+      "selectable_chords": []
+    },
+    "scoped_route_b": {
+      "all_files_present": true,
+      "all_hashes_verified": true,
+      "catalog_items": 30,
+      "dir": "loans/scoped_route_b",
+      "hash_mismatch_rels": [],
+      "label": "限域 60..65 路线B",
+      "missing_rels": [],
+      "note_count": 6,
+      "route": "B_contract_continuous",
+      "selectable_chords": []
+    }
+  }
+}

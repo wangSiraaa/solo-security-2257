@@ -1,0 +1,91 @@
+{
+  "beats_per_bar": 4,
+  "bpm": 100.0,
+  "duration_beats": 8.0,
+  "id": "YI-DUAL-PIANO-01",
+  "kind": "dual_piano_rehearsal",
+  "license_id": "LIC-YI-REHEARSAL-01",
+  "material_basis": "venue_piano_rig",
+  "shared_calibration_slot": "SLOT-CALIB-20261205-1900",
+  "title_zh": "乙的双琴演练（同场唯一校时项）",
+  "voices": [
+    {
+      "events": [
+        {
+          "beat": 0.0,
+          "dur_beats": 1.0,
+          "midi": 60,
+          "velocity": 88
+        },
+        {
+          "beat": 1.0,
+          "dur_beats": 1.0,
+          "midi": 64,
+          "velocity": 88
+        },
+        {
+          "beat": 2.0,
+          "dur_beats": 1.0,
+          "midi": 67,
+          "velocity": 88
+        },
+        {
+          "beat": 3.0,
+          "dur_beats": 1.0,
+          "midi": 72,
+          "velocity": 88
+        },
+        {
+          "beat": 4.0,
+          "dur_beats": 2.0,
+          "midi": 67,
+          "velocity": 88
+        },
+        {
+          "beat": 6.0,
+          "dur_beats": 2.0,
+          "midi": 64,
+          "velocity": 88
+        }
+      ],
+      "gain": 0.5,
+      "id": "PIANO_I",
+      "kind": "venue_piano",
+      "name_zh": "乙·钢琴 I",
+      "source": "venue_piano"
+    },
+    {
+      "events": [
+        {
+          "beat": 0.0,
+          "dur_beats": 1.0,
+          "midi": 72,
+          "velocity": 80
+        },
+        {
+          "beat": 2.0,
+          "dur_beats": 1.0,
+          "midi": 72,
+          "velocity": 80
+        },
+        {
+          "beat": 4.0,
+          "dur_beats": 2.0,
+          "midi": 67,
+          "velocity": 80
+        },
+        {
+          "beat": 6.0,
+          "dur_beats": 2.0,
+          "midi": 65,
+          "velocity": 80
+        }
+      ],
+      "gain": 0.45,
+      "id": "PIANO_II",
+      "kind": "venue_piano",
+      "name_zh": "乙·钢琴 II",
+      "source": "venue_piano"
+    }
+  ]
+}
